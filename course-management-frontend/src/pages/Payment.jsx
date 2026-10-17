@@ -2044,7 +2044,7 @@ import {
   FaQrcode,
 } from "react-icons/fa";
 
-const API_URL = "http://localhost:3000";
+const API_URL = "https://hoop-heart-api.onrender.com";
 
 const UPI_ID = "r.abhisek2002-2@okaxis";
 

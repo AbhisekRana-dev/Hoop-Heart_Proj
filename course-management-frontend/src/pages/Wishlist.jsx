@@ -6,7 +6,7 @@ import { useNavigate } from "react-router-dom";
 import { Auth } from "../context/AuthContext";
 import { CartContext } from "../context/CartContext";
 
-const API_URL = "http://localhost:3000";
+const API_URL = "https://hoop-heart-api.onrender.com";
 
 const Wishlist = () => {
   const { user } = useContext(Auth);

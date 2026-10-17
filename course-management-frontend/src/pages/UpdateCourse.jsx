@@ -542,7 +542,9 @@ const UpdateCourse = () => {
     const loadProduct = async () => {
       try {
         setLoading(true);
-        const response = await axios.get(`http://localhost:3000/course/${id}`);
+        const response = await axios.get(
+          `https://hoop-heart-api.onrender.com/course/${id}`,
+        );
         const data = response.data;
 
         setCourseData({
@@ -636,7 +638,7 @@ const UpdateCourse = () => {
 
       const images = [...new Set([c_img.trim(), ...extraImages])];
 
-      await axios.put(`http://localhost:3000/course/${id}`, {
+      await axios.put(`https://hoop-heart-api.onrender.com/course/${id}`, {
         id,
         c_name: c_name.trim(),
         c_shop: c_shop.trim(),

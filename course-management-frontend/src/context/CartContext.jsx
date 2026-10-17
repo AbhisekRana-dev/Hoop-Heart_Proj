@@ -1752,7 +1752,7 @@ import React, {
 import axios from "axios";
 import { Auth } from "./AuthContext";
 
-const API_URL = "http://localhost:3000";
+const API_URL = "https://hoop-heart-api.onrender.com";
 const DEFAULT_STOCK = 10;
 
 export const CartContext = createContext(null);

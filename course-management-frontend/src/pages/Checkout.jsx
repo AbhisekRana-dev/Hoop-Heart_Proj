@@ -739,7 +739,7 @@ import { Auth } from "../context/AuthContext";
 
 import { FaArrowLeft, FaMapMarkerAlt, FaShoppingBag } from "react-icons/fa";
 
-const API = "http://localhost:3000";
+const API = "https://hoop-heart-api.onrender.com";
 
 const money = (n) => `₹${Number(n || 0).toLocaleString("en-IN")}`;
 

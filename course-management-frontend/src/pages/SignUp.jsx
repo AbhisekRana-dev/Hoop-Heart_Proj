@@ -2925,7 +2925,7 @@ const SignUp = () => {
       // ========================================================
 
       const existingEmail = await axios.get(
-        `http://localhost:3000/users?email=${encodeURIComponent(email.trim())}`,
+        `https://hoop-heart-api.onrender.com/users?email=${encodeURIComponent(email.trim())}`,
       );
 
       if (existingEmail.data.length > 0) {
@@ -2938,7 +2938,7 @@ const SignUp = () => {
       // ========================================================
 
       const existingPhone = await axios.get(
-        `http://localhost:3000/users?phone=${encodeURIComponent(phone)}`,
+        `https://hoop-heart-api.onrender.com/users?phone=${encodeURIComponent(phone)}`,
       );
 
       if (existingPhone.data.length > 0) {
@@ -2963,7 +2963,10 @@ const SignUp = () => {
       // SAVE USER TO JSON SERVER
       // ========================================================
 
-      const response = await axios.post("http://localhost:3000/users", newUser);
+      const response = await axios.post(
+        "https://hoop-heart-api.onrender.com/users",
+        newUser,
+      );
 
       // ========================================================
       // SUCCESS

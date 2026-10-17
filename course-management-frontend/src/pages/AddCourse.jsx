@@ -2195,7 +2195,7 @@ const AddCourse = () => {
         c_imgs: finalImages,
       };
 
-      await axios.post("http://localhost:3000/course", product);
+      await axios.post("https://hoop-heart-api.onrender.com", product);
 
       toast.success("Product added successfully");
 
