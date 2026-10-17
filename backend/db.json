@@ -1,0 +1,2028 @@
+{
+  "users": [
+    {
+      "id": "101",
+      "username": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "confirmPassword": "admin@123",
+      "role": "admin"
+    },
+    {
+      "id": "1",
+      "username": "User",
+      "email": "user@gmail.com",
+      "password": "user@123",
+      "confirmPassword": "user@123",
+      "role": "user"
+    },
+    {
+      "id": "hxxAcwMjLB0",
+      "username": "Abhisek Rana",
+      "email": "asd123@gmail.com",
+      "password": "asdfasdf",
+      "confirmPassword": "asdfasdf",
+      "role": "user"
+    },
+    {
+      "id": "1JMagqt9GyI",
+      "username": "Shaswata Ranjit",
+      "email": "shaswata123@gmail.com",
+      "password": "S@123",
+      "confirmPassword": "S@123",
+      "role": "user"
+    },
+    {
+      "id": "kAhXDAOrLSQ",
+      "username": "Animesh",
+      "email": "vtu19017@veltech.edu.in",
+      "password": "Abhisek@123",
+      "confirmPassword": "Abhisek@123",
+      "role": "user"
+    },
+    {
+      "id": "mSqrwqgkBbM",
+      "username": "Abhisek Rana",
+      "email": "vtu19018@veltech.edu.in",
+      "password": "Abhisek@123",
+      "confirmPassword": "Abhisek@123",
+      "role": "user"
+    },
+    {
+      "name": "Animesh Rana",
+      "email": "rabhisek2030@gmail.com",
+      "password": "Abhisek@123",
+      "role": "user",
+      "id": "mXKDTSuhFVs"
+    },
+    {
+      "name": "Aman Kumar",
+      "email": "aman1233@gmail.com",
+      "password": "Aman@123",
+      "role": "admin",
+      "id": "uln-7bw8cmg"
+    },
+    {
+      "name": "Ananda Rana",
+      "email": "Anandarana123@gmail.com",
+      "password": "Ananda@123",
+      "role": "user",
+      "id": "dfK3pg83G0k"
+    },
+    {
+      "name": "Abhisek1111",
+      "email": "rabhisek123@gmail.com",
+      "password": "Abhisek@123",
+      "role": "user",
+      "id": "I-wgdGkC9mk"
+    },
+    {
+      "name": "Abhisek Rana",
+      "email": "rabhisek56@gmail.com",
+      "password": "Abhisek@123",
+      "role": "user",
+      "id": "jEnrR9t9lRU"
+    },
+    {
+      "name": "jflib vfrv",
+      "email": "rabhisek28@gmail.com",
+      "password": "Abhisek@123",
+      "role": "user",
+      "id": "y2X-vPUPdC0"
+    },
+    {
+      "name": "Abhisek",
+      "email": "rabhisek203@gmail.com",
+      "password": "Abhisek@123",
+      "role": "user",
+      "id": "hrjV4cAhjZQ"
+    },
+    {
+      "name": "Abhisek Rana",
+      "email": "ranaabhisek2030@gmail.com",
+      "password": "Abhisek@123",
+      "role": "user",
+      "id": "77sTxkZ8BnM"
+    },
+    {
+      "name": "Abhisek Rana",
+      "email": "rabhisek200@gmail.com",
+      "phone": "7878787878",
+      "password": "Asd@1234",
+      "role": "user",
+      "phoneVerified": false,
+      "id": "bX-mdaB_0jk"
+    },
+    {
+      "name": "Biswajit Rana",
+      "email": "biswajit2030@gmail.com",
+      "phone": "9932770733",
+      "password": "Biswajit@123",
+      "role": "user",
+      "phoneVerified": false,
+      "id": "z_uES6xiFXQ"
+    }
+  ],
+  "course": [
+    {
+      "id": "6w3rRprg7qc",
+      "userId": "1",
+      "productId": "07P8rEp1nmo",
+      "c_name": "Diamond Encrusted Infinity Ring",
+      "c_shop": "Nandikishor Jewellery Works",
+      "c_collection": "sept, 2026",
+      "c_price": 42599,
+      "c_mrp": 45786,
+      "c_discount": "20% off",
+      "c_img": "https://kymee.in/cdn/shop/files/KRD0025.1748copy.webp?v=1755773453",
+      "c_imgs": [
+        "https://kymee.in/cdn/shop/files/KRD0025.1748copy.webp?v=1755773453",
+        "https://kymee.in/cdn/shop/files/KRD0025.2836copy.webp?v=1773898670&width=1946"
+      ],
+      "c_deliveryDays": 5,
+      "c_deliveryCharge": 0,
+      "c_returnDays": 7,
+      "c_rating": 4.7,
+      "c_reviews": 25,
+      "qty": 1
+    },
+    {
+      "id": "2",
+      "c_name": "Royal Ruby Gold Necklace",
+      "c_shop": "Rana Jewellers123",
+      "c_collection": "this month",
+      "c_price": 11950,
+      "c_mrp": 12547,
+      "c_deliveryCharge": 15,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120,
+      "c_img": "https://therajlaxmijewellers.in/cdn/shop/files/rn-image_picker_lib_temp_a4b17fcf-b4f2-465f-8370-7c0f5d599dfe.png",
+      "c_imgs": [
+        "https://therajlaxmijewellers.in/cdn/shop/files/rn-image_picker_lib_temp_a4b17fcf-b4f2-465f-8370-7c0f5d599dfe.png"
+      ]
+    },
+    {
+      "id": "3",
+      "c_name": "Artistic Designer Handkerchief",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Handmade Home Decor",
+      "c_stock": 7,
+      "c_status": "hidden",
+      "c_price": 299,
+      "c_mrp": 399,
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120,
+      "c_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s",
+      "c_imgs": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s"
+      ]
+    },
+    {
+      "id": "4",
+      "c_name": "Diamond Heart Bangle Bracelet",
+      "c_shop": "Rana jewellery",
+      "c_collection": "recently",
+      "c_price": 13500,
+      "c_mrp": 175000,
+      "c_deliveryCharge": 75,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120,
+      "c_img": "https://cdn.itshot.com/product/r/e/real-diamond-heart-bangle-bracelet-for-women-14k-gold-255ct_hd0843_wr.jpg?w=1",
+      "c_imgs": [
+        "https://cdn.itshot.com/product/r/e/real-diamond-heart-bangle-bracelet-for-women-14k-gold-255ct_hd0843_wr.jpg?w=1"
+      ]
+    },
+    {
+      "id": "5",
+      "c_name": "Graceful Textured Hoop Earrings",
+      "c_shop": "Rana jewellery",
+      "c_collection": "recently",
+      "c_price": 69850,
+      "c_mrp": 87500,
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120,
+      "c_img": "https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw6569a08a/images/hi-res/502113HXEAAA00_1.jpg",
+      "c_imgs": [
+        "https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw6569a08a/images/hi-res/502113HXEAAA00_1.jpg"
+      ]
+    },
+    {
+      "id": "6",
+      "c_name": "personalised gifts",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "last months",
+      "c_price": 599,
+      "c_img": "https://i.ytimg.com/vi/7wJ9kjhy4Pk/sddefault.jpg?v=64ed894b",
+      "c_imgs": [
+        "https://i.ytimg.com/vi/7wJ9kjhy4Pk/sddefault.jpg?v=64ed894b"
+      ],
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120
+    },
+    {
+      "id": "7",
+      "c_name": "Mother's day gift",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "last months",
+      "c_price": 799,
+      "c_img": "https://i.etsystatic.com/29939306/r/il/ecaf6a/4779318947/il_1588xN.4779318947_l8w4.jpg",
+      "c_imgs": [
+        "https://i.etsystatic.com/29939306/r/il/ecaf6a/4779318947/il_1588xN.4779318947_l8w4.jpg"
+      ],
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120
+    },
+    {
+      "id": "8",
+      "c_name": "Elegant Gold Bracelet",
+      "c_shop": "Rana jewellery",
+      "c_collection": "this month",
+      "c_price": 788,
+      "c_img": "https://img-va.myshopline.com/image/store/1658889809875/970fd0e9-56fd-4233-a291-d5ed95fbfc8e.png?w=1140&h=1140",
+      "c_imgs": [
+        "https://img-va.myshopline.com/image/store/1658889809875/970fd0e9-56fd-4233-a291-d5ed95fbfc8e.png?w=1140&h=1140"
+      ],
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120
+    },
+    {
+      "id": "IV54hGy20mg",
+      "c_name": "knjhb",
+      "c_shop": "rfvrtg",
+      "c_collection": "knj",
+      "c_price": 154,
+      "c_img": "https://imgs.search.brave.com/-5NOBhEBtPMjNWjf988CNuEkAypzNDPM7ddB7xgaIPY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWd2/My5mb3Rvci5jb20v/aW1hZ2VzL2NvdmVy/LXBob3RvLWltYWdl/L0ZlbWFsZS1wb3J0/cmFpdC13aXRoLWEt/dHJhbnNwYXJlbnQtUE5HLWJhY2tncm91bmQtZWRpdGVkLXVz/aW5nLUZvdG9yLXBob3RvLWVkaXRvci5qcGc",
+      "c_imgs": [
+        "https://imgs.search.brave.com/-5NOBhEBtPMjNWjf988CNuEkAypzNDPM7ddB7xgaIPY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWd2/My5mb3Rvci5jb20v/aW1hZ2VzL2NvdmVy/LXBob3RvLWltYWdl/L0ZlbWFsZS1wb3J0/cmFpdC13aXRoLWEt/dHJhbnNwYXJlbnQtUE5HLWJhY2tncm91bmQtZWRpdGVkLXVz/aW5nLUZvdG9yLXBob3RvLWVkaXRvci5qcGc"
+      ],
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120
+    },
+    {
+      "id": "hh-001",
+      "c_name": "Gold Plated Temple Necklace Set",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 2499,
+      "c_mrp": 3499,
+      "c_discount": "29% off",
+      "c_description": "A stylish jewellery piece designed for festive occasions and everyday elegance.",
+      "c_tags": [
+        "necklace",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 32,
+      "c_img": "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-002",
+      "c_name": "Classic Citygold Long Necklace",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Citygold",
+      "c_price": 1899,
+      "c_mrp": 2699,
+      "c_discount": "30% off",
+      "c_description": "A lightweight citygold design with a classic Indian-inspired finish, suitable for gifting.",
+      "c_tags": [
+        "necklace",
+        "indian",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 39,
+      "c_img": "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-003",
+      "c_name": "Rose Gold Heart Pendant",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1299,
+      "c_mrp": 1799,
+      "c_discount": "28% off",
+      "c_description": "A simple and elegant design that adds a polished look to both traditional and western outfits.",
+      "c_tags": [
+        "pendant",
+        "rose",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 46,
+      "c_img": "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-004",
+      "c_name": "Traditional Kundan Choker Necklace",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 3299,
+      "c_mrp": 4499,
+      "c_discount": "27% off",
+      "c_description": "A detailed statement piece with a rich finish, created for weddings, festivals and special occasions.",
+      "c_tags": [
+        "kundan",
+        "necklace",
+        "indian",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3,
+      "c_reviews": 53,
+      "c_img": "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-005",
+      "c_name": "Elegant Pearl Drop Earrings",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 899,
+      "c_mrp": 1299,
+      "c_discount": "31% off",
+      "c_description": "A graceful accessory with a comfortable design that works well for daily wear and celebrations.",
+      "c_tags": [
+        "pearl",
+        "earrings",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 60,
+      "c_img": "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-006",
+      "c_name": "Golden Jhumka Earrings",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1199,
+      "c_mrp": 1699,
+      "c_discount": "29% off",
+      "c_description": "A stylish jewellery piece designed for festive occasions and everyday elegance.",
+      "c_tags": [
+        "jhumka",
+        "earrings",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 67,
+      "c_img": "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-007",
+      "c_name": "Minimal Citygold Hoop Earrings",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Citygold",
+      "c_price": 699,
+      "c_mrp": 999,
+      "c_discount": "30% off",
+      "c_description": "A lightweight citygold design with a classic Indian-inspired finish, suitable for gifting.",
+      "c_tags": [
+        "hoop",
+        "earrings",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 74,
+      "c_img": "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-008",
+      "c_name": "American Diamond Stud Earrings",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1499,
+      "c_mrp": 2199,
+      "c_discount": "32% off",
+      "c_description": "A simple and elegant design that adds a polished look to both traditional and western outfits.",
+      "c_tags": [
+        "diamond",
+        "earrings",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3,
+      "c_reviews": 81,
+      "c_img": "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-009",
+      "c_name": "Classic Gold Plated Ring",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 799,
+      "c_mrp": 1199,
+      "c_discount": "33% off",
+      "c_description": "A detailed statement piece with a rich finish, created for weddings, festivals and special occasions.",
+      "c_tags": [
+        "ring",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 88,
+      "c_img": "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-010",
+      "c_name": "Adjustable Citygold Solitaire Ring",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Citygold",
+      "c_price": 599,
+      "c_mrp": 899,
+      "c_discount": "33% off",
+      "c_description": "A graceful accessory with a comfortable design that works well for daily wear and celebrations.",
+      "c_tags": [
+        "ring",
+        "solitaire",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 95,
+      "c_img": "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-011",
+      "c_name": "Floral Gold Ring",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 999,
+      "c_mrp": 1499,
+      "c_discount": "33% off",
+      "c_description": "A stylish jewellery piece designed for festive occasions and everyday elegance.",
+      "c_tags": [
+        "ring",
+        "floral",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 102,
+      "c_img": "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-012",
+      "c_name": "Couple Heart Ring Set",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1299,
+      "c_mrp": 1899,
+      "c_discount": "32% off",
+      "c_description": "A lightweight citygold design with a classic Indian-inspired finish, suitable for gifting.",
+      "c_tags": [
+        "couple",
+        "ring",
+        "heart",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3,
+      "c_reviews": 109,
+      "c_img": "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-013",
+      "c_name": "Slim Gold Bracelet",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1099,
+      "c_mrp": 1599,
+      "c_discount": "31% off",
+      "c_description": "A simple and elegant design that adds a polished look to both traditional and western outfits.",
+      "c_tags": [
+        "bracelet",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 116,
+      "c_img": "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-014",
+      "c_name": "Classic Citygold Kada Bracelet",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Citygold",
+      "c_price": 1599,
+      "c_mrp": 2299,
+      "c_discount": "30% off",
+      "c_description": "A detailed statement piece with a rich finish, created for weddings, festivals and special occasions.",
+      "c_tags": [
+        "kada",
+        "bracelet",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 123,
+      "c_img": "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-015",
+      "c_name": "Charm Bracelet with Heart",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 899,
+      "c_mrp": 1299,
+      "c_discount": "31% off",
+      "c_description": "A graceful accessory with a comfortable design that works well for daily wear and celebrations.",
+      "c_tags": [
+        "charm",
+        "bracelet",
+        "heart",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 130,
+      "c_img": "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-016",
+      "c_name": "Traditional Gold Plated Bangles Set",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1999,
+      "c_mrp": 2899,
+      "c_discount": "31% off",
+      "c_description": "A stylish jewellery piece designed for festive occasions and everyday elegance.",
+      "c_tags": [
+        "bangles",
+        "gold",
+        "indian",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3,
+      "c_reviews": 137,
+      "c_img": "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-017",
+      "c_name": "Citygold Leaf Pendant Set",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Citygold",
+      "c_price": 1399,
+      "c_mrp": 1999,
+      "c_discount": "30% off",
+      "c_description": "A lightweight citygold design with a classic Indian-inspired finish, suitable for gifting.",
+      "c_tags": [
+        "pendant",
+        "set",
+        "leaf",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 144,
+      "c_img": "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-018",
+      "c_name": "Lakshmi Design Pendant Necklace",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 2799,
+      "c_mrp": 3899,
+      "c_discount": "28% off",
+      "c_description": "A simple and elegant design that adds a polished look to both traditional and western outfits.",
+      "c_tags": [
+        "temple",
+        "pendant",
+        "necklace",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 151,
+      "c_img": "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-019",
+      "c_name": "Antique Finish Temple Earrings",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1699,
+      "c_mrp": 2399,
+      "c_discount": "29% off",
+      "c_description": "A detailed statement piece with a rich finish, created for weddings, festivals and special occasions.",
+      "c_tags": [
+        "temple",
+        "earrings",
+        "antique",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 158,
+      "c_img": "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-021",
+      "c_name": "Pearl and Gold Necklace",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 2199,
+      "c_mrp": 3199,
+      "c_discount": "31% off",
+      "c_description": "A stylish jewellery piece designed for festive occasions and everyday elegance.",
+      "c_tags": [
+        "pearl",
+        "necklace",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 172,
+      "c_img": "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-022",
+      "c_name": "Daily Wear Citygold Chain",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Citygold",
+      "c_price": 999,
+      "c_mrp": 1499,
+      "c_discount": "33% off",
+      "c_description": "A lightweight citygold design with a classic Indian-inspired finish, suitable for gifting.",
+      "c_tags": [
+        "chain",
+        "citygold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 179,
+      "c_img": "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-023",
+      "c_name": "Layered Gold Look Chain",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1799,
+      "c_mrp": 2499,
+      "c_discount": "28% off",
+      "c_description": "A simple and elegant design that adds a polished look to both traditional and western outfits.",
+      "c_tags": [
+        "layered",
+        "chain",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 186,
+      "c_img": "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-024",
+      "c_name": "Bridal Kundan Earrings",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 2499,
+      "c_mrp": 3599,
+      "c_discount": "31% off",
+      "c_description": "A detailed statement piece with a rich finish, created for weddings, festivals and special occasions.",
+      "c_tags": [
+        "bridal",
+        "kundan",
+        "earrings",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3,
+      "c_reviews": 193,
+      "c_img": "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-025",
+      "c_name": "Ruby Look Pendant Set",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 2299,
+      "c_mrp": 3299,
+      "c_discount": "30% off",
+      "c_description": "A graceful accessory with a comfortable design that works well for daily wear and celebrations.",
+      "c_tags": [
+        "ruby",
+        "pendant",
+        "set",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 200,
+      "c_img": "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-026",
+      "c_name": "Emerald Look Citygold Necklace",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Citygold",
+      "c_price": 1999,
+      "c_mrp": 2899,
+      "c_discount": "31% off",
+      "c_description": "A stylish jewellery piece designed for festive occasions and everyday elegance.",
+      "c_tags": [
+        "emerald",
+        "necklace",
+        "citygold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 207,
+      "c_img": "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-027",
+      "c_name": "Infinity Love Bracelet",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 899,
+      "c_mrp": 1299,
+      "c_discount": "31% off",
+      "c_description": "A lightweight citygold design with a classic Indian-inspired finish, suitable for gifting.",
+      "c_tags": [
+        "infinity",
+        "bracelet",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 214,
+      "c_img": "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-028",
+      "c_name": "Butterfly Pendant Necklace",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 1199,
+      "c_mrp": 1699,
+      "c_discount": "29% off",
+      "c_description": "A simple and elegant design that adds a polished look to both traditional and western outfits.",
+      "c_tags": [
+        "butterfly",
+        "pendant",
+        "necklace",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3,
+      "c_reviews": 221,
+      "c_img": "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-029",
+      "c_name": "Round Gold Finish Studs",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_price": 649,
+      "c_mrp": 949,
+      "c_discount": "32% off",
+      "c_description": "A detailed statement piece with a rich finish, created for weddings, festivals and special occasions.",
+      "c_tags": [
+        "studs",
+        "earrings",
+        "gold",
+        "jewelry"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 228,
+      "c_img": "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true"
+      ]
+    },
+    {
+      "id": "hh-1001",
+      "c_name": "Classic Gold Hoop Earrings",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Earrings",
+      "c_price": 3610,
+      "c_mrp": 4510,
+      "c_discount": "20% off",
+      "c_description": "Classic Gold Hoop Earrings from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "earrings"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.1,
+      "c_reviews": 20,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5000",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5000",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15000",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25000",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35000"
+      ]
+    },
+    {
+      "id": "hh-1002",
+      "c_name": "Elegant Gold Pearl Drop Earrings",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Necklaces",
+      "c_price": 3770,
+      "c_mrp": 4710,
+      "c_discount": "20% off",
+      "c_description": "Elegant Gold Pearl Drop Earrings from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "necklaces"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.8,
+      "c_reviews": 37,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5001",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5001",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15001",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25001",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35001"
+      ]
+    },
+    {
+      "id": "hh-1003",
+      "c_name": "Royal Gold Crystal Stud Earrings",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Bracelets",
+      "c_price": 3920,
+      "c_mrp": 4900,
+      "c_discount": "20% off",
+      "c_description": "Royal Gold Crystal Stud Earrings from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "bracelets"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 54,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5002",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5002",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15002",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25002",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35002"
+      ]
+    },
+    {
+      "id": "hh-1004",
+      "c_name": "Modern Gold Rose Gold Necklace",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Rings",
+      "c_price": 4080,
+      "c_mrp": 5100,
+      "c_discount": "20% off",
+      "c_description": "Modern Gold Rose Gold Necklace from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "rings"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.4,
+      "c_reviews": 71,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5003",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5003",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15003",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25003",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35003"
+      ]
+    },
+    {
+      "id": "hh-1005",
+      "c_name": "Graceful Gold Layered Charm Necklace",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Jewelry Boxes",
+      "c_price": 4230,
+      "c_mrp": 5280,
+      "c_discount": "20% off",
+      "c_description": "Graceful Gold Layered Charm Necklace from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "jewelry boxes"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.2,
+      "c_reviews": 88,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5004",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5004",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15004",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25004",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35004"
+      ]
+    },
+    {
+      "id": "hh-1006",
+      "c_name": "Premium Gold Heart Pendant Necklace",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Earrings",
+      "c_price": 4380,
+      "c_mrp": 5470,
+      "c_discount": "20% off",
+      "c_description": "Premium Gold Heart Pendant Necklace from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "earrings"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.9,
+      "c_reviews": 105,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5005",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5005",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15005",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25005",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35005"
+      ]
+    },
+    {
+      "id": "hh-1007",
+      "c_name": "Chic Gold Kundan Choker",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Necklaces",
+      "c_price": 4540,
+      "c_mrp": 5670,
+      "c_discount": "20% off",
+      "c_description": "Chic Gold Kundan Choker from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "necklaces"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.7,
+      "c_reviews": 122,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5006",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5006",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15006",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25006",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35006"
+      ]
+    },
+    {
+      "id": "hh-1008",
+      "c_name": "Delicate Gold Slim Chain Bracelet",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Bracelets",
+      "c_price": 4690,
+      "c_mrp": 5860,
+      "c_discount": "20% off",
+      "c_description": "Delicate Gold Slim Chain Bracelet from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "bracelets"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 139,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5007",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5007",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15007",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25007",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35007"
+      ]
+    },
+    {
+      "id": "hh-1009",
+      "c_name": "Statement Gold Charm Bracelet",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Artificial Jewellery",
+      "c_subCategory": "Rings",
+      "c_price": 4840,
+      "c_mrp": 6050,
+      "c_discount": "20% off",
+      "c_description": "Statement Gold Charm Bracelet from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "jewelry",
+        "jewellery",
+        "fashion",
+        "accessory",
+        "rings"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.3,
+      "c_reviews": 156,
+      "c_img": "https://loremflickr.com/800/800/jewelry,earrings?lock=5008",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=5008",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=15008",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=25008",
+        "https://loremflickr.com/800/800/jewelry,earrings?lock=35008"
+      ]
+    },
+    {
+      "id": "hh-1138",
+      "c_name": "Natural Crystal Fabric Wall Art",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Handmade Home Decor",
+      "c_subCategory": "Embroidery",
+      "c_price": 500,
+      "c_mrp": 620,
+      "c_discount": "19% off",
+      "c_description": "Natural Crystal Fabric Wall Art from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "home decor",
+        "decor",
+        "handmade",
+        "interior",
+        "embroidery"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.8,
+      "c_reviews": 89,
+      "c_img": "https://loremflickr.com/800/800/handmade,home,decor?lock=5137",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/handmade,home,decor?lock=5137",
+        "https://loremflickr.com/800/800/handmade,home,decor?lock=15137",
+        "https://loremflickr.com/800/800/handmade,home,decor?lock=25137",
+        "https://loremflickr.com/800/800/handmade,home,decor?lock=35137"
+      ]
+    },
+    {
+      "id": "hh-1139",
+      "c_name": "Decorative Crystal Wooden Decor",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "this month",
+      "c_category": "Handmade Home Decor",
+      "c_subCategory": "Heart Decorations",
+      "c_price": 660,
+      "c_mrp": 820,
+      "c_discount": "20% off",
+      "c_description": "Decorative Crystal Wooden Decor from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_tags": [
+        "home decor",
+        "decor",
+        "handmade",
+        "interior",
+        "heart decorations"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 106,
+      "c_img": "https://loremflickr.com/800/800/handmade,home,decor?lock=5138",
+      "c_imgs": [
+        "https://loremflickr.com/800/800/handmade,home,decor?lock=5138",
+        "https://loremflickr.com/800/800/handmade,home,decor?lock=15138",
+        "https://loremflickr.com/800/800/handmade,home,decor?lock=25138",
+        "https://loremflickr.com/800/800/handmade,home,decor?lock=35138"
+      ]
+    },
+    {
+      "id": "vuFUPh0Pymc",
+      "c_name": "Artistic Designer Handkerchief",
+      "c_shop": "Hoop&Heart assured",
+      "c_collection": "october",
+      "c_category": "Handmade Home Decor",
+      "c_stock": 5,
+      "c_status": "hidden",
+      "c_price": 299,
+      "c_mrp": 399,
+      "c_deliveryCharge": 25,
+      "c_deliveryDays": 5,
+      "c_returnDays": 7,
+      "c_rating": 4.1,
+      "c_reviews": 12,
+      "c_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHF0Ui07K8rSDxyvT90croS34ysg0Bl7gxBg13XZc5Km_Fe2nYBnnJ5SM&s=10",
+      "c_imgs": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHF0Ui07K8rSDxyvT90croS34ysg0Bl7gxBg13XZc5Km_Fe2nYBnnJ5SM&s=10",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvIbBNCN9GeWUPXlhwTX2PilwA1rJ7o0pOaN633zoVODUqOmihlIUjiA&s=10",
+        "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/67f1126ce2b614be518918df/rumal-1-420x420.png"
+      ]
+    },
+    {
+      "id": "hh-1140",
+      "c_name": "Elegant Gold Hoop Earrings",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Earrings",
+      "c_price": 499,
+      "c_mrp": 699,
+      "c_discount": "29% off",
+      "c_description": "Elegant Gold Hoop Earrings, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "earrings",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600"
+      ]
+    },
+    {
+      "id": "hh-1141",
+      "c_name": "Traditional Kundan Statement Earrings",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Ethnic Jewellery",
+      "c_price": 799,
+      "c_mrp": 1199,
+      "c_discount": "33% off",
+      "c_description": "Traditional Kundan Statement Earrings, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "ethnic-jewellery",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600"
+      ]
+    },
+    {
+      "id": "hh-1142",
+      "c_name": "Minimal Pearl Drop Earrings",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Pearl Jewellery",
+      "c_price": 399,
+      "c_mrp": 599,
+      "c_discount": "33% off",
+      "c_description": "Minimal Pearl Drop Earrings, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "pearl-jewellery",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600"
+      ]
+    },
+    {
+      "id": "hh-1143",
+      "c_name": "Women's Stylish Everyday Handbag",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Handbags",
+      "c_price": 999,
+      "c_mrp": 1499,
+      "c_discount": "33% off",
+      "c_description": "Women's Stylish Everyday Handbag, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "handbags",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+      ]
+    },
+    {
+      "id": "hh-1144",
+      "c_name": "Chic Mini Shoulder Bag",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Shoulder Bags",
+      "c_price": 899,
+      "c_mrp": 1299,
+      "c_discount": "31% off",
+      "c_description": "Chic Mini Shoulder Bag, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "shoulder-bags",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600"
+      ]
+    },
+    {
+      "id": "hh-1145",
+      "c_name": "Women's Fashion Sunglasses",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Sunglasses",
+      "c_price": 599,
+      "c_mrp": 899,
+      "c_discount": "33% off",
+      "c_description": "Women's Fashion Sunglasses, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "sunglasses",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600"
+      ]
+    },
+    {
+      "id": "hh-1146",
+      "c_name": "Elegant Women's Wrist Watch",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Watches",
+      "c_price": 1099,
+      "c_mrp": 1599,
+      "c_discount": "31% off",
+      "c_description": "Elegant Women's Wrist Watch, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "watches",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+      ]
+    },
+    {
+      "id": "hh-1147",
+      "c_name": "Soft Pink Makeup Brush Set",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Makeup Accessories",
+      "c_price": 449,
+      "c_mrp": 699,
+      "c_discount": "36% off",
+      "c_description": "Soft Pink Makeup Brush Set, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "makeup-accessories",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"
+      ]
+    },
+    {
+      "id": "hh-1148",
+      "c_name": "Women's Floral Hair Claw Clips",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Hair Accessories",
+      "c_price": 199,
+      "c_mrp": 299,
+      "c_discount": "33% off",
+      "c_description": "Women's Floral Hair Claw Clips, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "hair-accessories",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600"
+      ]
+    },
+    {
+      "id": "hh-1149",
+      "c_name": "Women's Everyday Cosmetic Pouch",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_category": "Women's Beauty & Accessories",
+      "c_subCategory": "Cosmetic Bags",
+      "c_price": 349,
+      "c_mrp": 499,
+      "c_discount": "30% off",
+      "c_description": "Women's Everyday Cosmetic Pouch, a stylish accessory for everyday wear, special occasions, and gifting.",
+      "c_tags": [
+        "cosmetic-bags",
+        "women",
+        "fashion",
+        "accessories"
+      ],
+      "c_deliveryCharge": 0,
+      "c_deliveryDays": 5,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 60,
+      "c_img": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600",
+      "c_imgs": [
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"
+      ]
+    }
+  ],
+  "cart": [
+    {
+      "id": "OwKucWCRLuQ",
+      "userId": "101",
+      "productId": "3",
+      "c_name": "Artistic Designer Handkerchief",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_price": 299,
+      "c_mrp": 399,
+      "c_discount": "",
+      "c_description": "",
+      "c_category": "",
+      "c_subCategory": "",
+      "c_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s",
+      "c_imgs": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s"
+      ],
+      "c_deliveryDays": 5,
+      "c_deliveryCharge": 0,
+      "c_returnDays": 10,
+      "c_rating": 4.5,
+      "c_reviews": 120,
+      "qty": 1,
+      "createdAt": "2026-10-07T17:13:40.193Z"
+    },
+    {
+      "id": "TzywqAd7SvM",
+      "userId": "1",
+      "productId": "hh-001",
+      "c_name": "Gold Plated Temple Necklace Set",
+      "c_shop": "Rana Jewellers",
+      "c_collection": "this month",
+      "c_price": 2499,
+      "c_mrp": 3499,
+      "c_discount": "29% off",
+      "c_description": "A stylish jewellery piece designed for festive occasions and everyday elegance.",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_img": "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true"
+      ],
+      "c_deliveryDays": 5,
+      "c_deliveryCharge": 0,
+      "c_returnDays": 10,
+      "c_rating": 4.3999999999999995,
+      "c_reviews": 32,
+      "qty": 1,
+      "createdAt": "2026-10-07T19:59:49.028Z"
+    },
+    {
+      "id": "iScSOyEuYoo",
+      "userId": "1",
+      "productId": "hh-003",
+      "c_name": "Rose Gold Heart Pendant",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_price": 1299,
+      "c_mrp": 1799,
+      "c_discount": "28% off",
+      "c_description": "A simple and elegant design that adds a polished look to both traditional and western outfits.",
+      "c_category": "Jewellery",
+      "c_subCategory": "Jewellery",
+      "c_img": "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+      "c_imgs": [
+        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
+        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
+        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
+        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
+        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
+        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
+        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
+        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true"
+      ],
+      "c_deliveryDays": 5,
+      "c_deliveryCharge": 0,
+      "c_returnDays": 10,
+      "c_rating": 4.6,
+      "c_reviews": 46,
+      "qty": 1,
+      "createdAt": "2026-10-07T20:15:20.670Z"
+    }
+  ],
+  "saveLater": [
+    {
+      "id": "nONFYSpw138",
+      "type": "wishlist",
+      "userId": "1",
+      "productId": "3",
+      "c_name": "Artistic Designer Handkerchief",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_price": 399,
+      "c_mrp": 399,
+      "c_discount": "",
+      "c_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s",
+      "c_imgs": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s"
+      ],
+      "qty": 1,
+      "createdAt": "2026-09-25T22:13:53.227Z"
+    },
+    {
+      "id": "oXBCrIKFrao",
+      "type": "wishlist",
+      "userId": "mXKDTSuhFVs",
+      "productId": "3",
+      "c_name": "Artistic Designer Handkerchief",
+      "c_shop": "Hoop&Heart",
+      "c_collection": "recently",
+      "c_price": 299,
+      "c_mrp": 399,
+      "c_discount": "",
+      "c_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s",
+      "c_imgs": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s"
+      ],
+      "qty": 1,
+      "createdAt": "2026-10-07T22:24:58.179Z"
+    }
+  ],
+  "address": [
+    {
+      "id": "1",
+      "userId": "1",
+      "name": "Abhisek Rana",
+      "phone": "",
+      "type": "Home",
+      "house": "",
+      "street": "BTM Layout",
+      "landmark": "",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "pincode": "560076",
+      "fullAddress": "BTM Layout, Bangalore",
+      "isDefault": true,
+      "selected": true
+    },
+    {
+      "id": "evLzDDFYlAg",
+      "name": "dc",
+      "phone": "7878787878",
+      "pincode": "560077",
+      "houseNo": "Blossom Colive Pg",
+      "area": "6th main road, btm layout",
+      "city": "bengaluru",
+      "state": "Karnataka ",
+      "addressType": "Home",
+      "selected": false
+    }
+  ],
+  "deliverySettings": {
+    "deliveryPincodes": "560076,600062,721506",
+    "deliveryDays": 5,
+    "deliveryCharge": 0
+  },
+  "$schema": "./node_modules/json-server/schema.json",
+  "orders": [],
+  "giftCards": []
+}
