@@ -4281,6 +4281,11 @@ export const Orders = () => {
       order?.payment?.method ||
       "Not specified";
     const status = order?.status || order?.orderStatus || "Order placed";
+    const couponCode = String(order?.couponCode || "");
+    const couponDiscount = Number(order?.couponDiscount || 0);
+    const couponInfo = couponCode
+      ? `<div class="detail"><strong>Coupon applied</strong><br/>${escapeHtml(couponCode)}<br/><span class="muted">Savings: −${formatMoney(couponDiscount)}</span></div>`
+      : "";
 
     const invoiceWindow = window.open("", "_blank", "width=900,height=700");
     if (!invoiceWindow) {
@@ -4331,6 +4336,7 @@ export const Orders = () => {
         <div class="detail"><strong>Delivery address</strong><br/>${escapeHtml(address)}</div>
         <div class="detail"><strong>Payment method</strong><br/>${escapeHtml(payment)}</div>
         <div class="detail"><strong>Order status</strong><br/>${escapeHtml(status)}</div>
+        ${couponInfo}
       </div>
       <h2>Order items</h2><table><thead><tr><th>Item</th><th class="number">Qty</th><th class="number">Price</th><th class="number">Amount</th></tr></thead>
       <tbody>${invoiceRows}</tbody></table>
