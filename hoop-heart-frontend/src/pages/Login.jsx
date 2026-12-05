@@ -364,27 +364,20 @@ const Login = () => {
     }
 
     try {
-      const response = await axios.get(
-        `https://abhira-aura-api.onrender.com/users?email=${encodeURIComponent(
-          email.trim(),
-        )}&password=${encodeURIComponent(password)}`,
+      const response = await axios.post(
+        "https://abhira-aura-api.onrender.com/auth/login",
+        { email: email.trim(), password },
       );
 
-      if (!response.data || response.data.length === 0) {
-        toast.error("password is incorrect");
+      const authenticatedUser = response.data?.user;
+      if (!authenticatedUser) {
+        toast.error("Email or password is incorrect");
         return;
       }
 
-      const user = response.data[0];
-
-      /*
-        Keep the role stored in db.json.
-
-        Example:
-        role: "user"  -> normal user
-        role: "admin" -> admin
-      */
-      login(user);
+      // Keep the current session contract for the coupon admin screen.
+      // The database stores only a password hash; the password is never returned by PostgreSQL.
+      login({ ...authenticatedUser, password });
 
       toast.success("Login successful");
 
