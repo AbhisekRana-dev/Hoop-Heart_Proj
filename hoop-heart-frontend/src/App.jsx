@@ -22,8 +22,6 @@
 
 // import SavedAddresses from "./pages/SavedAddresses";
 // import Wishlist from "./pages/Wishlist";
-import AdminCoupons from "./pages/AdminCoupons";
-
 // import AuthContext from "./context/AuthContext";
 // import CartProvider from "./context/CartContext";
 
@@ -172,13 +170,7 @@ import AdminCoupons from "./pages/AdminCoupons";
 //       },
 
 //       // ========================================================
-//       // ADMIN COUPONS
-      {
-        path: "admin/coupons",
-        element: <AdminCoupons />,
-      },
-
-      // CUSTOMER CARE
+//       // CUSTOMER CARE
 //       // ========================================================
 
 //       {
@@ -255,6 +247,7 @@ import {
 
 import SavedAddresses from "./pages/SavedAddresses";
 import Wishlist from "./pages/Wishlist";
+import AdminCoupons from "./pages/AdminCoupons";
 
 import AuthContext from "./context/AuthContext";
 import CartProvider from "./context/CartContext";
@@ -374,6 +367,12 @@ const router = createBrowserRouter([
             <Wishlist />
           </AccountLayout>
         ),
+      },
+
+      // ADMIN COUPONS
+      {
+        path: "admin/coupons",
+        element: <AdminCoupons />,
       },
 
       // CUSTOMER CARE
