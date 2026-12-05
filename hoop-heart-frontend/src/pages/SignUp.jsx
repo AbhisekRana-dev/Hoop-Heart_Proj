@@ -2925,7 +2925,7 @@ const SignUp = () => {
       // ========================================================
 
       const existingEmail = await axios.get(
-        `https://hoop-heart-api.onrender.com/users?email=${encodeURIComponent(email.trim())}`,
+        `https://abhira-aura-api.onrender.com/users?email=${encodeURIComponent(email.trim())}`,
       );
 
       if (existingEmail.data.length > 0) {
@@ -2938,7 +2938,7 @@ const SignUp = () => {
       // ========================================================
 
       const existingPhone = await axios.get(
-        `https://hoop-heart-api.onrender.com/users?phone=${encodeURIComponent(phone)}`,
+        `https://abhira-aura-api.onrender.com/users?phone=${encodeURIComponent(phone)}`,
       );
 
       if (existingPhone.data.length > 0) {
@@ -2964,7 +2964,7 @@ const SignUp = () => {
       // ========================================================
 
       const response = await axios.post(
-        "https://hoop-heart-api.onrender.com/users",
+        "https://abhira-aura-api.onrender.com/users",
         newUser,
       );
 
