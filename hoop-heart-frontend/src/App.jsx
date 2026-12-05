@@ -22,6 +22,7 @@
 
 // import SavedAddresses from "./pages/SavedAddresses";
 // import Wishlist from "./pages/Wishlist";
+import AdminCoupons from "./pages/AdminCoupons";
 
 // import AuthContext from "./context/AuthContext";
 // import CartProvider from "./context/CartContext";
@@ -171,7 +172,13 @@
 //       },
 
 //       // ========================================================
-//       // CUSTOMER CARE
+//       // ADMIN COUPONS
+      {
+        path: "admin/coupons",
+        element: <AdminCoupons />,
+      },
+
+      // CUSTOMER CARE
 //       // ========================================================
 
 //       {
