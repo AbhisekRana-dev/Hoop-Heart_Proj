@@ -5326,7 +5326,7 @@ export const CustomerCare = () => {
   const generalEmail = "mailto:" + supportEmail + "?subject=" + encodeURIComponent("Hoop & Heart - General Support");
 
   return (
-    <div className="min-h-screen w-full bg-transparent py-1 transition-colors duration-300">
+    <div className="w-full bg-transparent py-1 transition-colors duration-300">
       <div className="mx-auto w-full max-w-6xl space-y-6">
         <section className="relative overflow-hidden rounded-3xl border border-slate-700/80 bg-gradient-to-br from-[#17263d] via-[#172033] to-[#111827] p-5 shadow-xl shadow-black/10 sm:p-7 lg:p-8">
           <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-blue-500/10 blur-3xl"></div>
