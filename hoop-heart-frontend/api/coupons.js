@@ -61,7 +61,7 @@ function parseCoupon(input) {
   const discountType = input.discountType === "fixed" ? "fixed" : "percent";
   const discountValue = Number(input.discountValue);
   const minOrder = Math.max(0, Number(input.minOrder || 0));
-  const maxDiscount = input.maxDiscount === "" || input.maxDiscount == null ? null : Math.max(0, Number(input.maxDiscount));
+  const maxDiscount = input.maxDiscount === "" || input.maxDiscount == null ? null : Number(input.maxDiscount);
   const usageLimit = input.usageLimit === "" || input.usageLimit == null ? null : Number(input.usageLimit);
   const startsAt = input.startsAt ? new Date(input.startsAt) : null;
   const expiresAt = input.expiresAt ? new Date(input.expiresAt) : null;
@@ -70,6 +70,7 @@ function parseCoupon(input) {
   if (!Number.isFinite(discountValue) || discountValue <= 0) throw new Error("Discount must be greater than zero.");
   if (discountType === "percent" && discountValue > 100) throw new Error("Percentage discount cannot exceed 100%.");
   if (!Number.isFinite(minOrder)) throw new Error("Enter a valid minimum order amount.");
+  if (maxDiscount !== null && (!Number.isFinite(maxDiscount) || maxDiscount < 0)) throw new Error("Maximum discount must be zero or more.");
   if (usageLimit !== null && (!Number.isInteger(usageLimit) || usageLimit < 1)) throw new Error("Usage limit must be a positive whole number.");
   if (startsAt && Number.isNaN(startsAt.getTime())) throw new Error("Start date is invalid.");
   if (expiresAt && Number.isNaN(expiresAt.getTime())) throw new Error("Expiry date is invalid.");
@@ -107,6 +108,7 @@ export default async function handler(req, res) {
   const isAdmin = verifyAdminSession(req);
   try {
     if (req.method === "GET") {
+      if (req.headers.authorization && !isAdmin) return send(res, 401, { message: "Admin session expired. Please sign in again." });
       const result = isAdmin
         ? await pool.query("SELECT * FROM coupons ORDER BY created_at DESC")
         : await pool.query("SELECT * FROM coupons WHERE active=TRUE AND (starts_at IS NULL OR starts_at<=NOW()) AND (expires_at IS NULL OR expires_at>NOW()) AND (usage_limit IS NULL OR usage_count<usage_limit) ORDER BY created_at DESC");
