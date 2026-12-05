@@ -1,126 +1,12 @@
 {
   "users": [
     {
-      "id": "101",
-      "username": "Admin",
-      "email": "admin@gmail.com",
-      "password": "admin@123",
-      "confirmPassword": "admin@123",
+      "id": "abhira-aura-admin-001",
+      "username": "Abhira & Aura Admin",
+      "name": "Abhira & Aura Admin",
+      "email": "r.abhisek2002@gmail.com",
+      "password": "AuraAdmin#26!b7W2",
       "role": "admin"
-    },
-    {
-      "id": "1",
-      "username": "User",
-      "email": "user@gmail.com",
-      "password": "user@123",
-      "confirmPassword": "user@123",
-      "role": "user"
-    },
-    {
-      "id": "hxxAcwMjLB0",
-      "username": "Abhisek Rana",
-      "email": "asd123@gmail.com",
-      "password": "asdfasdf",
-      "confirmPassword": "asdfasdf",
-      "role": "user"
-    },
-    {
-      "id": "1JMagqt9GyI",
-      "username": "Shaswata Ranjit",
-      "email": "shaswata123@gmail.com",
-      "password": "S@123",
-      "confirmPassword": "S@123",
-      "role": "user"
-    },
-    {
-      "id": "kAhXDAOrLSQ",
-      "username": "Animesh",
-      "email": "vtu19017@veltech.edu.in",
-      "password": "Abhisek@123",
-      "confirmPassword": "Abhisek@123",
-      "role": "user"
-    },
-    {
-      "id": "mSqrwqgkBbM",
-      "username": "Abhisek Rana",
-      "email": "vtu19018@veltech.edu.in",
-      "password": "Abhisek@123",
-      "confirmPassword": "Abhisek@123",
-      "role": "user"
-    },
-    {
-      "name": "Animesh Rana",
-      "email": "rabhisek2030@gmail.com",
-      "password": "Abhisek@123",
-      "role": "user",
-      "id": "mXKDTSuhFVs"
-    },
-    {
-      "name": "Aman Kumar",
-      "email": "aman1233@gmail.com",
-      "password": "Aman@123",
-      "role": "admin",
-      "id": "uln-7bw8cmg"
-    },
-    {
-      "name": "Ananda Rana",
-      "email": "Anandarana123@gmail.com",
-      "password": "Ananda@123",
-      "role": "user",
-      "id": "dfK3pg83G0k"
-    },
-    {
-      "name": "Abhisek1111",
-      "email": "rabhisek123@gmail.com",
-      "password": "Abhisek@123",
-      "role": "user",
-      "id": "I-wgdGkC9mk"
-    },
-    {
-      "name": "Abhisek Rana",
-      "email": "rabhisek56@gmail.com",
-      "password": "Abhisek@123",
-      "role": "user",
-      "id": "jEnrR9t9lRU"
-    },
-    {
-      "name": "jflib vfrv",
-      "email": "rabhisek28@gmail.com",
-      "password": "Abhisek@123",
-      "role": "user",
-      "id": "y2X-vPUPdC0"
-    },
-    {
-      "name": "Abhisek",
-      "email": "rabhisek203@gmail.com",
-      "password": "Abhisek@123",
-      "role": "user",
-      "id": "hrjV4cAhjZQ"
-    },
-    {
-      "name": "Abhisek Rana",
-      "email": "ranaabhisek2030@gmail.com",
-      "password": "Abhisek@123",
-      "role": "user",
-      "id": "77sTxkZ8BnM"
-    },
-    {
-      "name": "Abhisek Rana",
-      "email": "rabhisek200@gmail.com",
-      "phone": "7878787878",
-      "password": "Asd@1234",
-      "role": "user",
-      "phoneVerified": false,
-      "id": "bX-mdaB_0jk"
-    },
-    {
-      "name": "Biswajit Rana",
-      "email": "biswajit2030@gmail.com",
-      "phone": "9932770733",
-      "password": "Biswajit@123",
-      "role": "user",
-      "phoneVerified": false,
-      "id": "z_uES6xiFXQ"
     }
   ],
   "course": [
@@ -129,7 +15,7 @@
       "userId": "1",
       "productId": "07P8rEp1nmo",
       "c_name": "Diamond Encrusted Infinity Ring",
-      "c_shop": "Nandikishor Jewellery Works",
+      "c_shop": "Abhira & Aura",
       "c_collection": "sept, 2026",
       "c_price": 42599,
       "c_mrp": 45786,
@@ -149,7 +35,7 @@
     {
       "id": "2",
       "c_name": "Royal Ruby Gold Necklace",
-      "c_shop": "Rana Jewellers123",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_price": 11950,
       "c_mrp": 12547,
@@ -166,7 +52,7 @@
     {
       "id": "3",
       "c_name": "Artistic Designer Handkerchief",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Handmade Home Decor",
       "c_stock": 7,
@@ -186,7 +72,7 @@
     {
       "id": "4",
       "c_name": "Diamond Heart Bangle Bracelet",
-      "c_shop": "Rana jewellery",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_price": 13500,
       "c_mrp": 175000,
@@ -203,7 +89,7 @@
     {
       "id": "5",
       "c_name": "Graceful Textured Hoop Earrings",
-      "c_shop": "Rana jewellery",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_price": 69850,
       "c_mrp": 87500,
@@ -220,7 +106,7 @@
     {
       "id": "6",
       "c_name": "personalised gifts",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "last months",
       "c_price": 599,
       "c_img": "https://i.ytimg.com/vi/7wJ9kjhy4Pk/sddefault.jpg?v=64ed894b",
@@ -235,7 +121,7 @@
     {
       "id": "7",
       "c_name": "Mother's day gift",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "last months",
       "c_price": 799,
       "c_img": "https://i.etsystatic.com/29939306/r/il/ecaf6a/4779318947/il_1588xN.4779318947_l8w4.jpg",
@@ -250,7 +136,7 @@
     {
       "id": "8",
       "c_name": "Elegant Gold Bracelet",
-      "c_shop": "Rana jewellery",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_price": 788,
       "c_img": "https://img-va.myshopline.com/image/store/1658889809875/970fd0e9-56fd-4233-a291-d5ed95fbfc8e.png?w=1140&h=1140",
@@ -265,7 +151,7 @@
     {
       "id": "IV54hGy20mg",
       "c_name": "knjhb",
-      "c_shop": "rfvrtg",
+      "c_shop": "Abhira & Aura",
       "c_collection": "knj",
       "c_price": 154,
       "c_img": "https://imgs.search.brave.com/-5NOBhEBtPMjNWjf988CNuEkAypzNDPM7ddB7xgaIPY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWd2/My5mb3Rvci5jb20v/aW1hZ2VzL2NvdmVy/LXBob3RvLWltYWdl/L0ZlbWFsZS1wb3J0/cmFpdC13aXRoLWEt/dHJhbnNwYXJlbnQtUE5HLWJhY2tncm91bmQtZWRpdGVkLXVz/aW5nLUZvdG9yLXBob3RvLWVkaXRvci5qcGc",
@@ -280,7 +166,7 @@
     {
       "id": "hh-001",
       "c_name": "Gold Plated Temple Necklace Set",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -313,7 +199,7 @@
     {
       "id": "hh-002",
       "c_name": "Classic Citygold Long Necklace",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Citygold",
@@ -346,7 +232,7 @@
     {
       "id": "hh-003",
       "c_name": "Rose Gold Heart Pendant",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -380,7 +266,7 @@
     {
       "id": "hh-004",
       "c_name": "Traditional Kundan Choker Necklace",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -414,7 +300,7 @@
     {
       "id": "hh-005",
       "c_name": "Elegant Pearl Drop Earrings",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -447,7 +333,7 @@
     {
       "id": "hh-006",
       "c_name": "Golden Jhumka Earrings",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -481,7 +367,7 @@
     {
       "id": "hh-007",
       "c_name": "Minimal Citygold Hoop Earrings",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Citygold",
@@ -515,7 +401,7 @@
     {
       "id": "hh-008",
       "c_name": "American Diamond Stud Earrings",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -548,7 +434,7 @@
     {
       "id": "hh-009",
       "c_name": "Classic Gold Plated Ring",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -581,7 +467,7 @@
     {
       "id": "hh-010",
       "c_name": "Adjustable Citygold Solitaire Ring",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Citygold",
@@ -615,7 +501,7 @@
     {
       "id": "hh-011",
       "c_name": "Floral Gold Ring",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -649,7 +535,7 @@
     {
       "id": "hh-012",
       "c_name": "Couple Heart Ring Set",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -683,7 +569,7 @@
     {
       "id": "hh-013",
       "c_name": "Slim Gold Bracelet",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -716,7 +602,7 @@
     {
       "id": "hh-014",
       "c_name": "Classic Citygold Kada Bracelet",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Citygold",
@@ -750,7 +636,7 @@
     {
       "id": "hh-015",
       "c_name": "Charm Bracelet with Heart",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -784,7 +670,7 @@
     {
       "id": "hh-016",
       "c_name": "Traditional Gold Plated Bangles Set",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -818,7 +704,7 @@
     {
       "id": "hh-017",
       "c_name": "Citygold Leaf Pendant Set",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Citygold",
@@ -853,7 +739,7 @@
     {
       "id": "hh-018",
       "c_name": "Lakshmi Design Pendant Necklace",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -888,7 +774,7 @@
     {
       "id": "hh-019",
       "c_name": "Antique Finish Temple Earrings",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -922,7 +808,7 @@
     {
       "id": "hh-021",
       "c_name": "Pearl and Gold Necklace",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -956,7 +842,7 @@
     {
       "id": "hh-022",
       "c_name": "Daily Wear Citygold Chain",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Citygold",
@@ -989,7 +875,7 @@
     {
       "id": "hh-023",
       "c_name": "Layered Gold Look Chain",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -1023,7 +909,7 @@
     {
       "id": "hh-024",
       "c_name": "Bridal Kundan Earrings",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -1057,7 +943,7 @@
     {
       "id": "hh-025",
       "c_name": "Ruby Look Pendant Set",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -1091,7 +977,7 @@
     {
       "id": "hh-026",
       "c_name": "Emerald Look Citygold Necklace",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Citygold",
@@ -1125,7 +1011,7 @@
     {
       "id": "hh-027",
       "c_name": "Infinity Love Bracelet",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -1159,7 +1045,7 @@
     {
       "id": "hh-028",
       "c_name": "Butterfly Pendant Necklace",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -1193,7 +1079,7 @@
     {
       "id": "hh-029",
       "c_name": "Round Gold Finish Studs",
-      "c_shop": "Rana Jewellers",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Jewellery",
       "c_subCategory": "Jewellery",
@@ -1227,14 +1113,14 @@
     {
       "id": "hh-1001",
       "c_name": "Classic Gold Hoop Earrings",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Earrings",
       "c_price": 3610,
       "c_mrp": 4510,
       "c_discount": "20% off",
-      "c_description": "Classic Gold Hoop Earrings from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Classic Gold Hoop Earrings from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1258,14 +1144,14 @@
     {
       "id": "hh-1002",
       "c_name": "Elegant Gold Pearl Drop Earrings",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Necklaces",
       "c_price": 3770,
       "c_mrp": 4710,
       "c_discount": "20% off",
-      "c_description": "Elegant Gold Pearl Drop Earrings from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Elegant Gold Pearl Drop Earrings from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1289,14 +1175,14 @@
     {
       "id": "hh-1003",
       "c_name": "Royal Gold Crystal Stud Earrings",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Bracelets",
       "c_price": 3920,
       "c_mrp": 4900,
       "c_discount": "20% off",
-      "c_description": "Royal Gold Crystal Stud Earrings from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Royal Gold Crystal Stud Earrings from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1320,14 +1206,14 @@
     {
       "id": "hh-1004",
       "c_name": "Modern Gold Rose Gold Necklace",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Rings",
       "c_price": 4080,
       "c_mrp": 5100,
       "c_discount": "20% off",
-      "c_description": "Modern Gold Rose Gold Necklace from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Modern Gold Rose Gold Necklace from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1351,14 +1237,14 @@
     {
       "id": "hh-1005",
       "c_name": "Graceful Gold Layered Charm Necklace",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Jewelry Boxes",
       "c_price": 4230,
       "c_mrp": 5280,
       "c_discount": "20% off",
-      "c_description": "Graceful Gold Layered Charm Necklace from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Graceful Gold Layered Charm Necklace from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1382,14 +1268,14 @@
     {
       "id": "hh-1006",
       "c_name": "Premium Gold Heart Pendant Necklace",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Earrings",
       "c_price": 4380,
       "c_mrp": 5470,
       "c_discount": "20% off",
-      "c_description": "Premium Gold Heart Pendant Necklace from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Premium Gold Heart Pendant Necklace from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1413,14 +1299,14 @@
     {
       "id": "hh-1007",
       "c_name": "Chic Gold Kundan Choker",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Necklaces",
       "c_price": 4540,
       "c_mrp": 5670,
       "c_discount": "20% off",
-      "c_description": "Chic Gold Kundan Choker from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Chic Gold Kundan Choker from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1444,14 +1330,14 @@
     {
       "id": "hh-1008",
       "c_name": "Delicate Gold Slim Chain Bracelet",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Bracelets",
       "c_price": 4690,
       "c_mrp": 5860,
       "c_discount": "20% off",
-      "c_description": "Delicate Gold Slim Chain Bracelet from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Delicate Gold Slim Chain Bracelet from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1475,14 +1361,14 @@
     {
       "id": "hh-1009",
       "c_name": "Statement Gold Charm Bracelet",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Artificial Jewellery",
       "c_subCategory": "Rings",
       "c_price": 4840,
       "c_mrp": 6050,
       "c_discount": "20% off",
-      "c_description": "Statement Gold Charm Bracelet from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Statement Gold Charm Bracelet from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "jewelry",
         "jewellery",
@@ -1506,14 +1392,14 @@
     {
       "id": "hh-1138",
       "c_name": "Natural Crystal Fabric Wall Art",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Handmade Home Decor",
       "c_subCategory": "Embroidery",
       "c_price": 500,
       "c_mrp": 620,
       "c_discount": "19% off",
-      "c_description": "Natural Crystal Fabric Wall Art from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Natural Crystal Fabric Wall Art from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "home decor",
         "decor",
@@ -1537,14 +1423,14 @@
     {
       "id": "hh-1139",
       "c_name": "Decorative Crystal Wooden Decor",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "this month",
       "c_category": "Handmade Home Decor",
       "c_subCategory": "Heart Decorations",
       "c_price": 660,
       "c_mrp": 820,
       "c_discount": "20% off",
-      "c_description": "Decorative Crystal Wooden Decor from Hoop&Heart, selected for stylish everyday use, gifting and special occasions.",
+      "c_description": "Decorative Crystal Wooden Decor from Abhira & Aura, selected for stylish everyday use, gifting and special occasions.",
       "c_tags": [
         "home decor",
         "decor",
@@ -1568,7 +1454,7 @@
     {
       "id": "vuFUPh0Pymc",
       "c_name": "Artistic Designer Handkerchief",
-      "c_shop": "Hoop&Heart assured",
+      "c_shop": "Abhira & Aura",
       "c_collection": "october",
       "c_category": "Handmade Home Decor",
       "c_stock": 5,
@@ -1590,7 +1476,7 @@
     {
       "id": "hh-1140",
       "c_name": "Elegant Gold Hoop Earrings",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Earrings",
@@ -1617,7 +1503,7 @@
     {
       "id": "hh-1141",
       "c_name": "Traditional Kundan Statement Earrings",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Ethnic Jewellery",
@@ -1644,7 +1530,7 @@
     {
       "id": "hh-1142",
       "c_name": "Minimal Pearl Drop Earrings",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Pearl Jewellery",
@@ -1671,7 +1557,7 @@
     {
       "id": "hh-1143",
       "c_name": "Women's Stylish Everyday Handbag",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Handbags",
@@ -1698,7 +1584,7 @@
     {
       "id": "hh-1144",
       "c_name": "Chic Mini Shoulder Bag",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Shoulder Bags",
@@ -1725,7 +1611,7 @@
     {
       "id": "hh-1145",
       "c_name": "Women's Fashion Sunglasses",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Sunglasses",
@@ -1752,7 +1638,7 @@
     {
       "id": "hh-1146",
       "c_name": "Elegant Women's Wrist Watch",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Watches",
@@ -1779,7 +1665,7 @@
     {
       "id": "hh-1147",
       "c_name": "Soft Pink Makeup Brush Set",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Makeup Accessories",
@@ -1806,7 +1692,7 @@
     {
       "id": "hh-1148",
       "c_name": "Women's Floral Hair Claw Clips",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Hair Accessories",
@@ -1833,7 +1719,7 @@
     {
       "id": "hh-1149",
       "c_name": "Women's Everyday Cosmetic Pouch",
-      "c_shop": "Hoop&Heart",
+      "c_shop": "Abhira & Aura",
       "c_collection": "recently",
       "c_category": "Women's Beauty & Accessories",
       "c_subCategory": "Cosmetic Bags",
@@ -1858,171 +1744,15 @@
       ]
     }
   ],
-  "cart": [
-    {
-      "id": "OwKucWCRLuQ",
-      "userId": "101",
-      "productId": "3",
-      "c_name": "Artistic Designer Handkerchief",
-      "c_shop": "Hoop&Heart",
-      "c_collection": "recently",
-      "c_price": 299,
-      "c_mrp": 399,
-      "c_discount": "",
-      "c_description": "",
-      "c_category": "",
-      "c_subCategory": "",
-      "c_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s",
-      "c_imgs": [
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s"
-      ],
-      "c_deliveryDays": 5,
-      "c_deliveryCharge": 0,
-      "c_returnDays": 10,
-      "c_rating": 4.5,
-      "c_reviews": 120,
-      "qty": 1,
-      "createdAt": "2026-10-07T17:13:40.193Z"
-    },
-    {
-      "id": "TzywqAd7SvM",
-      "userId": "1",
-      "productId": "hh-001",
-      "c_name": "Gold Plated Temple Necklace Set",
-      "c_shop": "Rana Jewellers",
-      "c_collection": "this month",
-      "c_price": 2499,
-      "c_mrp": 3499,
-      "c_discount": "29% off",
-      "c_description": "A stylish jewellery piece designed for festive occasions and everyday elegance.",
-      "c_category": "Jewellery",
-      "c_subCategory": "Jewellery",
-      "c_img": "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
-      "c_imgs": [
-        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
-        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true",
-        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
-        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
-        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
-        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
-        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
-        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true"
-      ],
-      "c_deliveryDays": 5,
-      "c_deliveryCharge": 0,
-      "c_returnDays": 10,
-      "c_rating": 4.3999999999999995,
-      "c_reviews": 32,
-      "qty": 1,
-      "createdAt": "2026-10-07T19:59:49.028Z"
-    },
-    {
-      "id": "iScSOyEuYoo",
-      "userId": "1",
-      "productId": "hh-003",
-      "c_name": "Rose Gold Heart Pendant",
-      "c_shop": "Hoop&Heart",
-      "c_collection": "recently",
-      "c_price": 1299,
-      "c_mrp": 1799,
-      "c_discount": "28% off",
-      "c_description": "A simple and elegant design that adds a polished look to both traditional and western outfits.",
-      "c_category": "Jewellery",
-      "c_subCategory": "Jewellery",
-      "c_img": "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
-      "c_imgs": [
-        "https://unsplash.com/photos/oO0JAOJhquk/download?force=true",
-        "https://unsplash.com/photos/VJZdxfvFGuo/download?force=true",
-        "https://unsplash.com/photos/zZLhoEwGCeM/download?force=true",
-        "https://unsplash.com/photos/Z0KoI2aysro/download?force=true",
-        "https://unsplash.com/photos/TmOPo7TpLzw/download?force=true",
-        "https://unsplash.com/photos/KOEX6sdij9w/download?force=true",
-        "https://unsplash.com/photos/NsH-CvU0deg/download?force=true",
-        "https://unsplash.com/photos/5ngCICAXiH0/download?force=true"
-      ],
-      "c_deliveryDays": 5,
-      "c_deliveryCharge": 0,
-      "c_returnDays": 10,
-      "c_rating": 4.6,
-      "c_reviews": 46,
-      "qty": 1,
-      "createdAt": "2026-10-07T20:15:20.670Z"
-    }
-  ],
-  "saveLater": [
-    {
-      "id": "nONFYSpw138",
-      "type": "wishlist",
-      "userId": "1",
-      "productId": "3",
-      "c_name": "Artistic Designer Handkerchief",
-      "c_shop": "Hoop&Heart",
-      "c_collection": "recently",
-      "c_price": 399,
-      "c_mrp": 399,
-      "c_discount": "",
-      "c_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s",
-      "c_imgs": [
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s"
-      ],
-      "qty": 1,
-      "createdAt": "2026-09-25T22:13:53.227Z"
-    },
-    {
-      "id": "oXBCrIKFrao",
-      "type": "wishlist",
-      "userId": "mXKDTSuhFVs",
-      "productId": "3",
-      "c_name": "Artistic Designer Handkerchief",
-      "c_shop": "Hoop&Heart",
-      "c_collection": "recently",
-      "c_price": 299,
-      "c_mrp": 399,
-      "c_discount": "",
-      "c_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s",
-      "c_imgs": [
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA1hneKR0Bb_fvPytNHsHr8NqtWhqHYL0GKw&s"
-      ],
-      "qty": 1,
-      "createdAt": "2026-10-07T22:24:58.179Z"
-    }
-  ],
-  "address": [
-    {
-      "id": "1",
-      "userId": "1",
-      "name": "Abhisek Rana",
-      "phone": "",
-      "type": "Home",
-      "house": "",
-      "street": "BTM Layout",
-      "landmark": "",
-      "city": "Bangalore",
-      "state": "Karnataka",
-      "pincode": "560076",
-      "fullAddress": "BTM Layout, Bangalore",
-      "isDefault": true,
-      "selected": true
-    },
-    {
-      "id": "evLzDDFYlAg",
-      "name": "dc",
-      "phone": "7878787878",
-      "pincode": "560077",
-      "houseNo": "Blossom Colive Pg",
-      "area": "6th main road, btm layout",
-      "city": "bengaluru",
-      "state": "Karnataka ",
-      "addressType": "Home",
-      "selected": false
-    }
-  ],
+  "cart": [],
+  "saveLater": [],
+  "address": [],
   "deliverySettings": {
     "deliveryPincodes": "560076,600062,721506",
     "deliveryDays": 5,
     "deliveryCharge": 0
   },
-  "$schema": "./node_modules/json-server/schema.json",
   "orders": [],
-  "giftCards": []
+  "giftCards": [],
+  "$schema": "./node_modules/json-server/schema.json"
 }
