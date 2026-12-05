@@ -365,7 +365,7 @@ const Login = () => {
 
     try {
       const response = await axios.get(
-        `https://hoop-heart-api.onrender.com/users?email=${encodeURIComponent(
+        `https://abhira-aura-api.onrender.com/users?email=${encodeURIComponent(
           email.trim(),
         )}&password=${encodeURIComponent(password)}`,
       );
@@ -461,7 +461,7 @@ const Login = () => {
           </h1>
 
           <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-            Login to your Hoop&Heart account.
+            Login to your Abhira & Aura account.
           </p>
         </div>
 
