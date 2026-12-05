@@ -147,7 +147,7 @@ export default function Checkout() {
         <button type="button" onClick={() => navigate(-1)} className="mb-5 inline-flex items-center gap-2 text-sm font-semibold text-blue-300 hover:text-blue-200"><FaArrowLeft /> Back to shopping</button>
 
         <div className="mb-7">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-400">Hoop & Heart checkout</p>
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-400">Abhira & Aura checkout</p>
           <h1 className="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">Review your order</h1>
           <p className="mt-2 text-sm text-slate-400">Confirm your delivery details and apply an offer before payment.</p>
         </div>
@@ -191,14 +191,14 @@ export default function Checkout() {
                   {items.map((item, index) => {
                     const qty = Math.max(1, Number(item.qty ?? item.quantity ?? 1));
                     const price = Number(item.c_price ?? item.price ?? 0);
-                    const name = item.c_name || item.name || "Hoop & Heart product";
+                    const name = item.c_name || item.name || "Abhira & Aura product";
                     const image = item.c_img || item.image || item.imageUrl || "";
                     return (
                       <div key={item.id ?? item.productId ?? index} className="flex min-w-0 gap-3 py-4 sm:gap-4">
                         <div className="h-20 w-20 shrink-0 overflow-hidden rounded-xl border border-slate-700 bg-white sm:h-24 sm:w-24"><img src={image} alt={name} className="h-full w-full object-contain p-1" /></div>
                         <div className="flex min-w-0 flex-1 flex-col justify-center">
                           <h3 className="break-words text-sm font-bold leading-5 text-white sm:text-base">{name}</h3>
-                          <p className="mt-1 text-xs text-slate-400">{item.c_shop || item.shop || "Hoop & Heart"}</p>
+                          <p className="mt-1 text-xs text-slate-400">{item.c_shop || item.shop || "Abhira & Aura"}</p>
                           <p className="mt-2 text-xs text-slate-400">Qty: {qty} × {money(price)}</p>
                         </div>
                         <p className="shrink-0 self-center text-sm font-extrabold text-white sm:text-base">{money(price * qty)}</p>
