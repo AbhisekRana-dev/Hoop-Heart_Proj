@@ -480,9 +480,9 @@
 
 //     id: product?.id ?? `hh-${Date.now()}-${Math.random()}`,
 
-//     c_name: product?.c_name || "Hoop&Heart Product",
+//     c_name: product?.c_name || "Abhira & Aura Product",
 
-//     c_shop: product?.c_shop || "Hoop&Heart",
+//     c_shop: product?.c_shop || "Abhira & Aura",
 
 //     c_collection: product?.c_collection || "this month",
 
@@ -897,7 +897,7 @@
 //           <div className="max-w-3xl">
 //             <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-400/20 bg-white/80 dark:bg-white/5 px-3 py-1.5 text-xs font-semibold text-blue-700 dark:text-blue-300 shadow-sm">
 //               <span className="h-2 w-2 rounded-full bg-emerald-500" />
-//               Hoop&Heart Collection
+//               Abhira & Aura Collection
 //             </div>
 
 //             <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight">
@@ -1062,7 +1062,7 @@
 
 //                     <div className="p-3.5">
 //                       <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400 truncate">
-//                         {product?.c_shop || "Hoop&Heart"}
+//                         {product?.c_shop || "Abhira & Aura"}
 //                       </p>
 
 //                       <h3 className="mt-1 text-sm sm:text-base font-bold leading-5 text-slate-900 dark:text-white line-clamp-2 min-h-[40px]">
@@ -1602,7 +1602,7 @@
 
 //           c_name: product.c_name,
 
-//           c_shop: product.c_shop || "Hoop&Heart",
+//           c_shop: product.c_shop || "Abhira & Aura",
 
 //           c_collection: product.c_collection || "",
 
@@ -1711,7 +1711,7 @@
 
 //           c_name: product.c_name,
 
-//           c_shop: product.c_shop || "Hoop&Heart",
+//           c_shop: product.c_shop || "Abhira & Aura",
 
 //           c_collection: product.c_collection || "",
 
@@ -1777,7 +1777,7 @@
 //         await navigator.share({
 //           title: product.c_name,
 
-//           text: `Check out ${product.c_name} on Hoop&Heart`,
+//           text: `Check out ${product.c_name} on Abhira & Aura`,
 
 //           url: window.location.href,
 //         });
@@ -1969,7 +1969,7 @@
 //               </div>
 
 //               <div className="pr-24 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-//                 {product.c_shop || "Hoop&Heart"} <span className="mx-2">•</span>
+//                 {product.c_shop || "Abhira & Aura"} <span className="mx-2">•</span>
 //                 <span className="text-green-600 font-semibold">
 //                   Verified Seller
 //                 </span>
@@ -2125,7 +2125,7 @@
 //                           <FaStore className="text-gray-600 mt-1" />
 //                           <div>
 //                             <p className="text-sm font-medium">
-//                               Fulfilled by {product.c_shop || "Hoop&Heart"}
+//                               Fulfilled by {product.c_shop || "Abhira & Aura"}
 //                             </p>
 //                             <p className="text-xs text-gray-500 mt-0.5">
 //                               Secure packaging and delivery
@@ -2297,7 +2297,7 @@
 //                     <div className="border border-gray-200 dark:border-[#33476b] rounded-xl p-4">
 //                       <p className="text-xs text-gray-500">Shop</p>
 //                       <p className="mt-1 font-semibold">
-//                         {product.c_shop || "Hoop&Heart"}
+//                         {product.c_shop || "Abhira & Aura"}
 //                       </p>
 //                     </div>
 //                     <div className="border border-gray-200 dark:border-[#33476b] rounded-xl p-4">
@@ -2346,7 +2346,7 @@
 //                       {product.c_manufacturer ||
 //                         product.manufacturer ||
 //                         product.c_shop ||
-//                         "Hoop&Heart"}
+//                         "Abhira & Aura"}
 //                     </p>
 //                     <p className="mt-3 text-sm text-gray-500">
 //                       Seller information provided by the product database.
@@ -2918,9 +2918,9 @@
 
 //     id: product?.id ?? `hh-${Date.now()}-${Math.random()}`,
 
-//     c_name: product?.c_name || "Hoop&Heart Product",
+//     c_name: product?.c_name || "Abhira & Aura Product",
 
-//     c_shop: product?.c_shop || "Hoop&Heart",
+//     c_shop: product?.c_shop || "Abhira & Aura",
 
 //     c_collection: product?.c_collection || "this month",
 
@@ -3330,7 +3330,7 @@
 //           <div className="max-w-4xl">
 //             <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-400/20 bg-white/80 dark:bg-white/5 px-3 py-1.5 text-xs font-semibold text-blue-700 dark:text-blue-300 shadow-sm">
 //               <span className="h-2 w-2 rounded-full bg-emerald-500" />
-//               Hoop&Heart Collection
+//               Abhira & Aura Collection
 //             </div>
 
 //             <h1 className="mt-3 text-3xl sm:text-4xl lg:text-[3.25rem] leading-tight font-black tracking-tight">
@@ -3446,7 +3446,7 @@
 //           <div className="mb-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
 //             <div>
 //               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400">
-//                 Hoop&Heart Catalogue
+//                 Abhira & Aura Catalogue
 //               </p>
 //               <h2 className="mt-1 text-xl sm:text-2xl font-black tracking-tight">
 //                 {selectedCategory || "All Products"}
@@ -3515,7 +3515,7 @@
 
 //                     <div className="p-3.5">
 //                       <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400 truncate">
-//                         {product?.c_shop || "Hoop&Heart"}
+//                         {product?.c_shop || "Abhira & Aura"}
 //                       </p>
 
 //                       <h3 className="mt-1 text-sm sm:text-base font-bold leading-5 text-slate-900 dark:text-white line-clamp-2 min-h-[40px]">
@@ -4130,9 +4130,9 @@
 
 //     id: product?.id ?? `hh-${Date.now()}-${Math.random()}`,
 
-//     c_name: product?.c_name || "Hoop&Heart Product",
+//     c_name: product?.c_name || "Abhira & Aura Product",
 
-//     c_shop: product?.c_shop || "Hoop&Heart",
+//     c_shop: product?.c_shop || "Abhira & Aura",
 
 //     c_collection: product?.c_collection || "this month",
 
@@ -4547,7 +4547,7 @@
 //           <div className="max-w-4xl">
 //             <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-400/20 bg-white/80 dark:bg-white/5 px-3 py-1.5 text-xs font-semibold text-blue-700 dark:text-blue-300 shadow-sm">
 //               <span className="h-2 w-2 rounded-full bg-emerald-500" />
-//               Hoop&Heart Collection
+//               Abhira & Aura Collection
 //             </div>
 
 //             <h1 className="mt-3 text-3xl sm:text-4xl lg:text-[3.25rem] leading-tight font-black tracking-tight">
@@ -4663,7 +4663,7 @@
 //           <div className="mb-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
 //             <div>
 //               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400">
-//                 Hoop&Heart Catalogue
+//                 Abhira & Aura Catalogue
 //               </p>
 //               <h2 className="mt-1 text-xl sm:text-2xl font-black tracking-tight">
 //                 {selectedCategory || "All Products"}
@@ -4739,7 +4739,7 @@
 //                     <div className="p-4">
 //                       <div className="flex items-center justify-between gap-2">
 //                         <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-slate-400 dark:text-slate-500 truncate">
-//                           {product?.c_shop || "Hoop&Heart"}
+//                           {product?.c_shop || "Abhira & Aura"}
 //                         </p>
 
 //                         {product?.c_category && (
@@ -5364,9 +5364,9 @@ const normalizeProduct = (product, source = "database") => {
 
     id: product?.id ?? `hh-${Date.now()}-${Math.random()}`,
 
-    c_name: product?.c_name || "Hoop&Heart Product",
+    c_name: product?.c_name || "Abhira & Aura Product",
 
-    c_shop: product?.c_shop || "Hoop&Heart",
+    c_shop: product?.c_shop || "Abhira & Aura",
 
     c_collection: product?.c_collection || "this month",
 
@@ -5868,7 +5868,7 @@ const CourseList = () => {
           <div className="max-w-4xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-400/20 bg-white/80 dark:bg-white/5 px-3 py-1.5 text-xs font-semibold text-blue-700 dark:text-blue-300 shadow-sm">
               <span className="h-2 w-2 rounded-full bg-emerald-500" />
-              Hoop&Heart Collection
+              Abhira & Aura Collection
             </div>
 
             <h1 className="mt-3 text-3xl sm:text-4xl lg:text-[3.25rem] leading-tight font-black tracking-tight">
@@ -5984,7 +5984,7 @@ const CourseList = () => {
           <div className="mb-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400">
-                Hoop&Heart Catalogue
+                Abhira & Aura Catalogue
               </p>
               <h2 className="mt-1 text-xl sm:text-2xl font-black tracking-tight">
                 {selectedCategory || "All Products"}
@@ -6078,7 +6078,7 @@ const CourseList = () => {
                     <div className="p-4">
                       <div className="flex items-center justify-between gap-2">
                         <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-slate-400 dark:text-slate-500 truncate">
-                          {product?.c_shop || "Hoop&Heart"}
+                          {product?.c_shop || "Abhira & Aura"}
                         </p>
 
                         {product?.c_category && (
