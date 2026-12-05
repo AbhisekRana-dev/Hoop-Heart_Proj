@@ -61,7 +61,7 @@ import HelpSupportChatbot from "../components/HelpSupportChatbot";
 // //                 Hello,
 // //               </p>
 // //               <p className="font-bold text-gray-900 dark:text-white truncate">
-// //                 Hoop&Heart Customer
+// //                 Abhira & Aura Customer
 // //               </p>
 // //             </div>
 // //           </div>
@@ -216,7 +216,7 @@ import HelpSupportChatbot from "../components/HelpSupportChatbot";
 // //     user?.username ||
 // //     user?.fullName ||
 // //     user?.displayName ||
-// //     "Hoop&Heart Customer";
+// //     "Abhira & Aura Customer";
 
 // //   const email = user?.email || "Email not added";
 // //   const phone =
@@ -1470,7 +1470,7 @@ import HelpSupportChatbot from "../components/HelpSupportChatbot";
 //               </p>
 
 //               <p className="font-bold text-gray-900 dark:text-white truncate">
-//                 Hoop&Heart Customer
+//                 Abhira & Aura Customer
 //               </p>
 //             </div>
 //           </div>
@@ -1646,7 +1646,7 @@ import HelpSupportChatbot from "../components/HelpSupportChatbot";
 //     user?.username ||
 //     user?.fullName ||
 //     user?.displayName ||
-//     "Hoop&Heart Customer";
+//     "Abhira & Aura Customer";
 
 //   const email = user?.email || "Email not added";
 
@@ -3416,7 +3416,7 @@ const AccountSidebar = () => {
               </p>
 
               <p className="font-bold text-gray-900 dark:text-white truncate">
-                Hoop&Heart Customer
+                Abhira & Aura Customer
               </p>
             </div>
           </div>
@@ -3592,7 +3592,7 @@ export const Profile = () => {
     user?.username ||
     user?.fullName ||
     user?.displayName ||
-    "Hoop&Heart Customer";
+    "Abhira & Aura Customer";
 
   const email = user?.email || "Email not added";
 
@@ -5322,8 +5322,8 @@ export const SavedAddresses = () => {
 export const CustomerCare = () => {
   const navigate = useNavigate();
   const supportEmail = "r.abhisek2002@gmail.com";
-  const returnEmail = "mailto:" + supportEmail + "?subject=" + encodeURIComponent("Hoop & Heart - Return or Refund Request");
-  const generalEmail = "mailto:" + supportEmail + "?subject=" + encodeURIComponent("Hoop & Heart - General Support");
+  const returnEmail = "mailto:" + supportEmail + "?subject=" + encodeURIComponent("Abhira & Aura - Return or Refund Request");
+  const generalEmail = "mailto:" + supportEmail + "?subject=" + encodeURIComponent("Abhira & Aura - General Support");
 
   return (
     <div className="w-full bg-transparent py-1 transition-colors duration-300">
