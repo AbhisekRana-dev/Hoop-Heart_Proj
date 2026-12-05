@@ -1,7 +1,7 @@
 {
-  "name": "backend",
+  "name": "abhira-aura-api",
   "version": "1.0.0",
-  "description": "Hoop&Heart API",
+  "description": "Abhira & Aura API",
   "main": "index.js",
   "scripts": {
     "start": "node ./node_modules/json-server/lib/bin.js db.json --host 0.0.0.0 --port $PORT"
