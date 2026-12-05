@@ -5,7 +5,7 @@ const { Pool } = pg;
 
 const DATABASE_URL = process.env.DATABASE_URL;
 const ADMIN_SECRET = process.env.COUPON_ADMIN_SECRET;
-const RENDER_API = "https://hoop-heart-api.onrender.com";
+const RENDER_API = "https://abhira-aura-api.onrender.com";
 if (!DATABASE_URL || !ADMIN_SECRET) throw new Error("Coupon API environment is incomplete.");
 
 const pool = globalThis.__hoopHeartCouponPool || new Pool({
