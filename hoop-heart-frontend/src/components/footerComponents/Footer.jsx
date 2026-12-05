@@ -12,9 +12,11 @@ const Footer = () => {
       <div className="mx-auto max-w-7xl px-4 pb-8 pt-10 sm:px-6 lg:px-8 lg:pt-14">
         <div className="grid grid-cols-2 gap-x-6 gap-y-9 sm:grid-cols-2 sm:gap-10 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
           <section className="col-span-2 lg:col-span-1">
-            <Link to="/" className="inline-flex items-center gap-3" aria-label="Hoop and Heart home">
-              <img src="/hoopLogo.png" alt="Abhira & Aura" className="h-12 w-12 rounded-xl border border-slate-700 bg-white object-contain p-1" />
-              <span className="text-2xl font-extrabold tracking-tight text-white">Hoop<span className="text-blue-400">&</span>Heart</span>
+            <Link to="/" className="inline-flex items-center gap-3" aria-label="Abhira & Aura home">
+              <span aria-hidden="true" className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-[#c59a52] bg-gradient-to-br from-[#fff7e6] via-[#f1d9ad] to-[#c79b55] shadow-[0_3px_12px_rgba(0,0,0,0.18)]">
+                <span className="font-serif text-[15px] font-bold tracking-[-0.08em] text-[#4e351e]">A<span className="mx-[1px] text-[#9a6c2e]">&</span>A</span>
+              </span>
+              <span className="text-2xl font-extrabold tracking-tight text-white">Abhira <span className="text-[#c59a52]">&</span> Aura</span>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-6 text-slate-400">
               Discover jewellery, thoughtful gifts and everyday finds chosen to make your style feel personal.
