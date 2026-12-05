@@ -553,7 +553,7 @@
 // //       userId: String(user.id || user.email || user.username || ""),
 // //       productId: String(product.productId || product.id),
 // //       c_name: product.c_name,
-// //       c_shop: product.c_shop || "Hoop&Heart",
+// //       c_shop: product.c_shop || "Abhira & Aura",
 // //       c_collection: product.c_collection || "",
 // //       c_price: Number(product.c_price || 0),
 // //       c_mrp: Number(product.c_mrp || originalPrice),
@@ -638,7 +638,7 @@
 // //           userId,
 // //           productId,
 // //           c_name: product.c_name,
-// //           c_shop: product.c_shop || "Hoop&Heart",
+// //           c_shop: product.c_shop || "Abhira & Aura",
 // //           c_collection: product.c_collection || "",
 // //           c_price: Number(product.c_price || 0),
 // //           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -705,7 +705,7 @@
 // //         await navigator.share({
 // //           title: product.c_name,
 
-// //           text: `Check out ${product.c_name} on Hoop&Heart`,
+// //           text: `Check out ${product.c_name} on Abhira & Aura`,
 
 // //           url: window.location.href,
 // //         });
@@ -1109,7 +1109,7 @@
 // //             <div className="relative p-4 sm:p-6 lg:p-6">
 // //                                                        {" "}
 // //               <div className="pr-24 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-// //                                                 {product.c_shop || "Hoop&Heart"}
+// //                                                 {product.c_shop || "Abhira & Aura"}
 // //                                                 <span className="mx-2">•</span>
 // //                                              {" "}
 // //                 <span className="text-emerald-600 font-semibold">
@@ -1296,7 +1296,7 @@
 // //                             <p className="text-sm font-medium">
 // //
 // //                                         Fulfilled by
-// //                                 {product.c_shop || "Hoop&Heart"}
+// //                                 {product.c_shop || "Abhira & Aura"}
 // //
 // //                                                  {" "}
 // //                             </p>
@@ -1610,7 +1610,7 @@
 // //                        {" "}
 // //                       <p className="mt-1 font-semibold">
 // //                                                                        {" "}
-// //                         {product.c_shop || "Hoop&Heart"}
+// //                         {product.c_shop || "Abhira & Aura"}
 // //                                                                    {" "}
 // //                       </p>
 // //
@@ -1709,7 +1709,7 @@
 // //                       {product.c_manufacturer ||
 // //                         product.manufacturer ||
 // //                         product.c_shop ||
-// //                         "Hoop&Heart"}
+// //                         "Abhira & Aura"}
 // //
 // //                          {" "}
 // //                     </p>
@@ -2835,7 +2835,7 @@
 // //       userId: String(user.id || user.email || user.username || ""),
 // //       productId: String(product.productId || product.id),
 // //       c_name: product.c_name,
-// //       c_shop: product.c_shop || "Hoop&Heart",
+// //       c_shop: product.c_shop || "Abhira & Aura",
 // //       c_collection: product.c_collection || "",
 // //       c_price: Number(product.c_price || 0),
 // //       c_mrp: Number(product.c_mrp || originalPrice),
@@ -2920,7 +2920,7 @@
 // //           userId,
 // //           productId,
 // //           c_name: product.c_name,
-// //           c_shop: product.c_shop || "Hoop&Heart",
+// //           c_shop: product.c_shop || "Abhira & Aura",
 // //           c_collection: product.c_collection || "",
 // //           c_price: Number(product.c_price || 0),
 // //           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -2987,7 +2987,7 @@
 // //         await navigator.share({
 // //           title: product.c_name,
 
-// //           text: `Check out ${product.c_name} on Hoop&Heart`,
+// //           text: `Check out ${product.c_name} on Abhira & Aura`,
 
 // //           url: window.location.href,
 // //         });
@@ -3391,7 +3391,7 @@
 // //             <div className="relative p-4 sm:p-6 lg:p-6">
 // //                                                        {" "}
 // //               <div className="pr-24 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-// //                                                 {product.c_shop || "Hoop&Heart"}
+// //                                                 {product.c_shop || "Abhira & Aura"}
 // //                                                 <span className="mx-2">•</span>
 // //                                              {" "}
 // //                 <span className="text-emerald-600 font-semibold">
@@ -3578,7 +3578,7 @@
 // //                             <p className="text-sm font-medium">
 // //
 // //                                         Fulfilled by
-// //                                 {product.c_shop || "Hoop&Heart"}
+// //                                 {product.c_shop || "Abhira & Aura"}
 // //
 // //                                                  {" "}
 // //                             </p>
@@ -3892,7 +3892,7 @@
 // //                        {" "}
 // //                       <p className="mt-1 font-semibold">
 // //                                                                        {" "}
-// //                         {product.c_shop || "Hoop&Heart"}
+// //                         {product.c_shop || "Abhira & Aura"}
 // //                                                                    {" "}
 // //                       </p>
 // //
@@ -3991,7 +3991,7 @@
 // //                       {product.c_manufacturer ||
 // //                         product.manufacturer ||
 // //                         product.c_shop ||
-// //                         "Hoop&Heart"}
+// //                         "Abhira & Aura"}
 // //
 // //                          {" "}
 // //                     </p>
@@ -5099,7 +5099,7 @@
 // //       userId: String(user.id || user.email || user.username || ""),
 // //       productId: String(product.productId || product.id),
 // //       c_name: product.c_name,
-// //       c_shop: product.c_shop || "Hoop&Heart",
+// //       c_shop: product.c_shop || "Abhira & Aura",
 // //       c_collection: product.c_collection || "",
 // //       c_price: Number(product.c_price || 0),
 // //       c_mrp: Number(product.c_mrp || originalPrice),
@@ -5184,7 +5184,7 @@
 // //           userId,
 // //           productId,
 // //           c_name: product.c_name,
-// //           c_shop: product.c_shop || "Hoop&Heart",
+// //           c_shop: product.c_shop || "Abhira & Aura",
 // //           c_collection: product.c_collection || "",
 // //           c_price: Number(product.c_price || 0),
 // //           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -5251,7 +5251,7 @@
 // //         await navigator.share({
 // //           title: product.c_name,
 
-// //           text: `Check out ${product.c_name} on Hoop&Heart`,
+// //           text: `Check out ${product.c_name} on Abhira & Aura`,
 
 // //           url: window.location.href,
 // //         });
@@ -5655,7 +5655,7 @@
 // //             <div className="relative p-4 sm:p-6 lg:p-6">
 // //                                                        {" "}
 // //               <div className="pr-24 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-// //                                                 {product.c_shop || "Hoop&Heart"}
+// //                                                 {product.c_shop || "Abhira & Aura"}
 // //                                                 <span className="mx-2">•</span>
 // //                                              {" "}
 // //                 <span className="text-emerald-600 font-semibold">
@@ -5842,7 +5842,7 @@
 // //                             <p className="text-sm font-medium">
 // //
 // //                                         Fulfilled by
-// //                                 {product.c_shop || "Hoop&Heart"}
+// //                                 {product.c_shop || "Abhira & Aura"}
 // //
 // //                                                  {" "}
 // //                             </p>
@@ -6156,7 +6156,7 @@
 // //                        {" "}
 // //                       <p className="mt-1 font-semibold">
 // //                                                                        {" "}
-// //                         {product.c_shop || "Hoop&Heart"}
+// //                         {product.c_shop || "Abhira & Aura"}
 // //                                                                    {" "}
 // //                       </p>
 // //
@@ -6255,7 +6255,7 @@
 // //                       {product.c_manufacturer ||
 // //                         product.manufacturer ||
 // //                         product.c_shop ||
-// //                         "Hoop&Heart"}
+// //                         "Abhira & Aura"}
 // //
 // //                          {" "}
 // //                     </p>
@@ -7518,7 +7518,7 @@
 // //       userId: String(user.id || user.email || user.username || ""),
 // //       productId: String(product.productId || product.id),
 // //       c_name: product.c_name,
-// //       c_shop: product.c_shop || "Hoop&Heart",
+// //       c_shop: product.c_shop || "Abhira & Aura",
 // //       c_collection: product.c_collection || "",
 // //       c_price: Number(product.c_price || 0),
 // //       c_mrp: Number(product.c_mrp || originalPrice),
@@ -7603,7 +7603,7 @@
 // //           userId,
 // //           productId,
 // //           c_name: product.c_name,
-// //           c_shop: product.c_shop || "Hoop&Heart",
+// //           c_shop: product.c_shop || "Abhira & Aura",
 // //           c_collection: product.c_collection || "",
 // //           c_price: Number(product.c_price || 0),
 // //           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -7670,7 +7670,7 @@
 // //         await navigator.share({
 // //           title: product.c_name,
 
-// //           text: `Check out ${product.c_name} on Hoop&Heart`,
+// //           text: `Check out ${product.c_name} on Abhira & Aura`,
 
 // //           url: window.location.href,
 // //         });
@@ -8074,7 +8074,7 @@
 // //             <div className="relative p-4 sm:p-6 lg:p-6">
 // //                                                        {" "}
 // //               <div className="pr-24 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-// //                                                 {product.c_shop || "Hoop&Heart"}
+// //                                                 {product.c_shop || "Abhira & Aura"}
 // //                                                 <span className="mx-2">•</span>
 // //                                              {" "}
 // //                 <span className="text-emerald-600 font-semibold">
@@ -8261,7 +8261,7 @@
 // //                             <p className="text-sm font-medium">
 // //
 // //                                         Fulfilled by
-// //                                 {product.c_shop || "Hoop&Heart"}
+// //                                 {product.c_shop || "Abhira & Aura"}
 // //
 // //                                                  {" "}
 // //                             </p>
@@ -8575,7 +8575,7 @@
 // //                        {" "}
 // //                       <p className="mt-1 font-semibold">
 // //                                                                        {" "}
-// //                         {product.c_shop || "Hoop&Heart"}
+// //                         {product.c_shop || "Abhira & Aura"}
 // //                                                                    {" "}
 // //                       </p>
 // //
@@ -8674,7 +8674,7 @@
 // //                       {product.c_manufacturer ||
 // //                         product.manufacturer ||
 // //                         product.c_shop ||
-// //                         "Hoop&Heart"}
+// //                         "Abhira & Aura"}
 // //
 // //                          {" "}
 // //                     </p>
@@ -10043,7 +10043,7 @@
 // //       userId: String(user.id || user.email || user.username || ""),
 // //       productId: String(product.productId || product.id),
 // //       c_name: product.c_name,
-// //       c_shop: product.c_shop || "Hoop&Heart",
+// //       c_shop: product.c_shop || "Abhira & Aura",
 // //       c_collection: product.c_collection || "",
 // //       c_price: Number(product.c_price || 0),
 // //       c_mrp: Number(product.c_mrp || originalPrice),
@@ -10128,7 +10128,7 @@
 // //           userId,
 // //           productId,
 // //           c_name: product.c_name,
-// //           c_shop: product.c_shop || "Hoop&Heart",
+// //           c_shop: product.c_shop || "Abhira & Aura",
 // //           c_collection: product.c_collection || "",
 // //           c_price: Number(product.c_price || 0),
 // //           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -10195,7 +10195,7 @@
 // //         await navigator.share({
 // //           title: product.c_name,
 
-// //           text: `Check out ${product.c_name} on Hoop&Heart`,
+// //           text: `Check out ${product.c_name} on Abhira & Aura`,
 
 // //           url: window.location.href,
 // //         });
@@ -10599,7 +10599,7 @@
 // //             <div className="relative p-4 sm:p-6 lg:p-6">
 // //                                                        {" "}
 // //               <div className="pr-24 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-// //                                                 {product.c_shop || "Hoop&Heart"}
+// //                                                 {product.c_shop || "Abhira & Aura"}
 // //                                                 <span className="mx-2">•</span>
 // //                                              {" "}
 // //                 <span className="text-emerald-600 font-semibold">
@@ -10786,7 +10786,7 @@
 // //                             <p className="text-sm font-medium">
 // //
 // //                                         Fulfilled by
-// //                                 {product.c_shop || "Hoop&Heart"}
+// //                                 {product.c_shop || "Abhira & Aura"}
 // //
 // //                                                  {" "}
 // //                             </p>
@@ -11100,7 +11100,7 @@
 // //                        {" "}
 // //                       <p className="mt-1 font-semibold">
 // //                                                                        {" "}
-// //                         {product.c_shop || "Hoop&Heart"}
+// //                         {product.c_shop || "Abhira & Aura"}
 // //                                                                    {" "}
 // //                       </p>
 // //
@@ -11199,7 +11199,7 @@
 // //                       {product.c_manufacturer ||
 // //                         product.manufacturer ||
 // //                         product.c_shop ||
-// //                         "Hoop&Heart"}
+// //                         "Abhira & Aura"}
 // //
 // //                          {" "}
 // //                     </p>
@@ -12635,7 +12635,7 @@
 //       userId: String(user.id || user.email || user.username || ""),
 //       productId: String(product.productId || product.id),
 //       c_name: product.c_name,
-//       c_shop: product.c_shop || "Hoop&Heart",
+//       c_shop: product.c_shop || "Abhira & Aura",
 //       c_collection: product.c_collection || "",
 //       c_price: Number(product.c_price || 0),
 //       c_mrp: Number(product.c_mrp || originalPrice),
@@ -12720,7 +12720,7 @@
 //           userId,
 //           productId,
 //           c_name: product.c_name,
-//           c_shop: product.c_shop || "Hoop&Heart",
+//           c_shop: product.c_shop || "Abhira & Aura",
 //           c_collection: product.c_collection || "",
 //           c_price: Number(product.c_price || 0),
 //           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -12787,7 +12787,7 @@
 //         await navigator.share({
 //           title: product.c_name,
 
-//           text: `Check out ${product.c_name} on Hoop&Heart`,
+//           text: `Check out ${product.c_name} on Abhira & Aura`,
 
 //           url: window.location.href,
 //         });
@@ -13191,7 +13191,7 @@
 //             <div className="relative p-4 sm:p-6 lg:p-6">
 //                                                        {" "}
 //               <div className="pr-24 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-//                                                 {product.c_shop || "Hoop&Heart"}
+//                                                 {product.c_shop || "Abhira & Aura"}
 //                                                 <span className="mx-2">•</span>
 //                                              {" "}
 //                 <span className="text-emerald-600 font-semibold">
@@ -13378,7 +13378,7 @@
 //                             <p className="text-sm font-medium">
 //
 //                                         Fulfilled by
-//                                 {product.c_shop || "Hoop&Heart"}
+//                                 {product.c_shop || "Abhira & Aura"}
 //
 //                                                  {" "}
 //                             </p>
@@ -13692,7 +13692,7 @@
 //                        {" "}
 //                       <p className="mt-1 font-semibold">
 //                                                                        {" "}
-//                         {product.c_shop || "Hoop&Heart"}
+//                         {product.c_shop || "Abhira & Aura"}
 //                                                                    {" "}
 //                       </p>
 //
@@ -13791,7 +13791,7 @@
 //                       {product.c_manufacturer ||
 //                         product.manufacturer ||
 //                         product.c_shop ||
-//                         "Hoop&Heart"}
+//                         "Abhira & Aura"}
 //
 //                          {" "}
 //                     </p>
@@ -15185,7 +15185,7 @@ const ProductDetails = () => {
       userId: String(user.id || user.email || user.username || ""),
       productId: String(product.productId || product.id),
       c_name: product.c_name,
-      c_shop: product.c_shop || "Hoop&Heart",
+      c_shop: product.c_shop || "Abhira & Aura",
       c_collection: product.c_collection || "",
       c_price: Number(product.c_price || 0),
       c_mrp: Number(product.c_mrp || originalPrice),
@@ -15270,7 +15270,7 @@ const ProductDetails = () => {
           userId,
           productId,
           c_name: product.c_name,
-          c_shop: product.c_shop || "Hoop&Heart",
+          c_shop: product.c_shop || "Abhira & Aura",
           c_collection: product.c_collection || "",
           c_price: Number(product.c_price || 0),
           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -15337,7 +15337,7 @@ const ProductDetails = () => {
         await navigator.share({
           title: product.c_name,
 
-          text: `Check out ${product.c_name} on Hoop&Heart`,
+          text: `Check out ${product.c_name} on Abhira & Aura`,
 
           url: window.location.href,
         });
@@ -15749,7 +15749,7 @@ const ProductDetails = () => {
             <div className="relative p-4 sm:p-6 lg:p-6">
                                                        {" "}
               <div className="pr-24 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-                                                {product.c_shop || "Hoop&Heart"}
+                                                {product.c_shop || "Abhira & Aura"}
                                                 <span className="mx-2">•</span> 
                                              {" "}
                 <span className="text-emerald-600 font-semibold">
@@ -15940,7 +15940,7 @@ const ProductDetails = () => {
                             <p className="text-sm font-medium">
                                                                                
                                         Fulfilled by                            
-                                {product.c_shop || "Hoop&Heart"}               
+                                {product.c_shop || "Abhira & Aura"}               
                                                                                
                                                  {" "}
                             </p>
@@ -16266,7 +16266,7 @@ const ProductDetails = () => {
                        {" "}
                       <p className="mt-1 font-semibold">
                                                                        {" "}
-                        {product.c_shop || "Hoop&Heart"}                       
+                        {product.c_shop || "Abhira & Aura"}                       
                                                                    {" "}
                       </p>
                                                                                
@@ -16365,7 +16365,7 @@ const ProductDetails = () => {
                       {product.c_manufacturer ||
                         product.manufacturer ||
                         product.c_shop ||
-                        "Hoop&Heart"}
+                        "Abhira & Aura"}
                                                                                
                          {" "}
                     </p>
