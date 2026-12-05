@@ -1,53 +1,42 @@
-import React, { createContext, useEffect, useState } from "react";
+import React,{createContext,useEffect,useState} from "react";
+import {API} from "../api";
 
-export const Auth = createContext();
-
-const AuthContext = ({ children }) => {
-  const [user, setUser] = useState(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    const storedUser = sessionStorage.getItem("user");
-
-    if (storedUser) {
-      try {
-        const parsedUser = JSON.parse(storedUser);
-
-        if (parsedUser && Object.keys(parsedUser).length > 0) {
-          setUser(parsedUser);
-        }
-      } catch (error) {
-        console.log(error);
-        sessionStorage.removeItem("user");
-      }
-    }
-
-    setLoading(false);
-  }, []);
-
-  const login = (data) => {
-    setUser(data);
-    sessionStorage.setItem("user", JSON.stringify(data));
-  };
-
-  const logout = () => {
-    setUser(null);
-    sessionStorage.removeItem("user");
-    localStorage.removeItem("user");
-  };
-
-  return (
-    <Auth.Provider
-      value={{
-        user,
-        login,
-        logout,
-        loading,
-      }}
-    >
-      {children}
-    </Auth.Provider>
-  );
+// eslint-disable-next-line react-refresh/only-export-components
+export const Auth=createContext();
+const TOKEN_KEY="hh_access_token",USER_KEY="user";
+const readSession=()=>{
+ try{
+  const token=sessionStorage.getItem(TOKEN_KEY),stored=sessionStorage.getItem(USER_KEY);
+  if(!token||!stored)return null;
+  const user=JSON.parse(stored);
+  if(!user?.id||!user?.role)return null;
+  return user;
+ }catch{return null;}
 };
 
-export default AuthContext;
+const AuthContext=({children})=>{
+ const [initialSession]=useState(readSession);
+ const [user,setUser]=useState(initialSession);
+ const [loading,setLoading]=useState(Boolean(initialSession));
+
+ useEffect(()=>{
+  const token=sessionStorage.getItem(TOKEN_KEY);
+  if(!token||!initialSession)return;
+  let active=true;
+  API.get("/auth/me").then(({data})=>{if(active)setUser(data);})
+   .catch(()=>{
+    if(!active)return;
+    sessionStorage.removeItem(TOKEN_KEY);
+    sessionStorage.removeItem(USER_KEY);
+    setUser(null);
+   })
+   .finally(()=>{if(active)setLoading(false);});
+  return()=>{active=false;};
+ },[initialSession]);
+
+ const login=(data,token)=>{
+  if(!data?.id||!token)throw new Error("A verified session is required.");
+  const safeUser={id:data.id,name:data.name||data.username||"",username:data.username||data.name||"",email:data.email||"",phone:data.phone||"",role:data.role||"user"};
+  setUser(safeUser);
+  sessionStorage.setItem(USER_KEY,JSON.stringify(safeUser));
+  sessio¶»§q«^

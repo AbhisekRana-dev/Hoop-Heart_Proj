@@ -1,15 +1,24 @@
 {
-  "name": "backend",
-  "version": "1.0.0",
-  "description": "Hoop&Heart API",
-  "main": "index.js",
+  "name": "hoop-heart-api",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Secure API for Hoop & Heart shopping and order management",
+  "main": "server.js",
   "scripts": {
-    "start": "node ./node_modules/json-server/lib/bin.js db.json --host 0.0.0.0 --port $PORT"
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "engines": { "node": ">=22" },
   "dependencies": {
-    "json-server": "^1.0.0-beta.15"
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "zod": "^4.1.12"
   }
 }
