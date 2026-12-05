@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Abhira&amp;Aura</title>
+  <desc id="desc">Abhira&amp;Aura — The Art of Everyday Elegance</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4ce"/><stop offset=".22" stop-color="#f4d58b"/>
+      <stop offset=".48" stop-color="#bd842e"/><stop offset=".7" stop-color="#ffe6a2"/><stop offset="1" stop-color="#98621e"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff5de"/><stop offset=".55" stop-color="#eed7b2"/><stop offset="1" stop-color="#d9b887"/></linearGradient>
+    <linearGradient id="wine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#790d29"/><stop offset=".55" stop-color="#4b0618"/><stop offset="1" stop-color="#26020d"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset dy="3" result="offset"/><feComponentTransfer><feFuncA type="linear" slope=".34"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Signature medallion -->
+  <g filter="url(#shadow)">
+    <circle cx="154" cy="164" r="137" fill="url(#wine)" stroke="url(#gold)" stroke-width="8"/>
+    <circle cx="154" cy="164" r="125" fill="none" stroke="#ffedbd" stroke-opacity=".8" stroke-width="2"/>
+    <path d="M86 118 Q154 48 222 118" fill="none" stroke="url(#gold)" stroke-width="3"/>
+    <g fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M154 80 C126 49 142 29 154 15 C166 29 182 49 154 80Z"/>
+      <path d="M145 80 C111 67 101 51 105 37 C123 42 139 56 145 80Z"/>
+      <path d="M163 80 C197 67 207 51 203 37 C185 42 169 56 163 80Z"/>
+    </g>
+    <text x="154" y="178" fill="url(#cream)" font-family="Georgia, 'Times New Roman', serif" font-size="88" text-anchor="middle" letter-spacing="-8">A&amp;A</text>
+    <path d="M82 208 Q108 234 128 215 Q154 195 180 215 Q202 234 226 208" fill="none" stroke="url(#gold)" stroke-width="4"/>
+    <path d="M154 229 C138 210 122 229 154 253 C186 229 170 210 154 229Z" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  </g>
+  <path d="M310 54 V278" stroke="url(#gold)" stroke-width="2.5" opacity=".9"/>
+  <path d="M328 165 H365" stroke="url(#gold)" stroke-width="2"/>
+  <!-- Crown flourish and wordmark -->
+  <g fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M770 66 C746 38 757 19 770 2 C783 19 794 38 770 66Z"/>
+    <path d="M760 65 C731 57 718 43 721 29 C740 35 754 47 760 65Z"/>
+    <path d="M780 65 C809 57 822 43 819 29 C800 35 786 47 780 65Z"/>
+    <path d="M700 65 H579 M840 65 H961" opacity=".9"/>
+  </g>
+  <text x="360" y="188" font-family="Georgia, 'Times New Roman', serif" font-size="126" font-weight="600" letter-spacing="-4" fill="url(#gold)" filter="url(#shadow)">Abhira<tspan fill="#9d1235" font-size="140">&amp;</tspan>Aura</text>
+  <text x="365" y="239" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="8" fill="#f1dfbf">THE ART OF EVERYDAY ELEGANCE</text>
+  <path d="M365 274 C560 294 835 294 1078 274" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1092 260 C1063 229 1037 257 1092 298 C1147 257 1121 229 1092 260Z" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M1092 270 L1092 282" stroke="#ffe5a3" stroke-width="3" stroke-linecap="round"/>
+</svg>
