@@ -1,13 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff7e5"/>
-      <stop offset=".52" stop-color="#e8c98f"/>
-      <stop offset="1" stop-color="#b9873f"/>
-    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1c8"/><stop offset=".42" stop-color="#ddb05c"/><stop offset="1" stop-color="#98611e"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#780d2c"/><stop offset="1" stop-color="#2a0310"/></linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="18" fill="#111827"/>
-  <circle cx="32" cy="32" r="24" fill="url(#gold)" stroke="#f7e6bf" stroke-width="1.5"/>
-  <circle cx="32" cy="32" r="20.5" fill="none" stroke="#89612e" stroke-opacity=".65"/>
-  <text x="32" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="700" letter-spacing="-2" fill="#4b321d">A&amp;A</text>
+  <circle cx="64" cy="64" r="60" fill="url(#w)" stroke="url(#g)" stroke-width="5"/>
+  <circle cx="64" cy="64" r="54" fill="none" stroke="#f8dfad" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#g)" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M64 38 C46 18 57 9 64 3 C71 9 82 18 64 38Z"/>
+    <path d="M58 37 C39 30 33 21 36 14 C47 17 55 25 58 37Z"/>
+    <path d="M70 37 C89 30 95 21 92 14 C81 17 73 25 70 37Z"/>
+  </g>
+  <text x="64" y="83" text-anchor="middle" font-family="Georgia,serif" font-size="43" font-weight="bold" letter-spacing="-4" fill="#fff0ca">A&amp;A</text>
+  <path d="M41 94 Q64 112 87 94" fill="none" stroke="url(#g)" stroke-width="2.5"/>
 </svg>
