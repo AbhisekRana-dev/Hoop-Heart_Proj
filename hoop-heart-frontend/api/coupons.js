@@ -40,72 +40,50 @@ async function apiRequest(path, options = {}) {
   return data;
 }
 
-function b64(value) {
-  return Buffer.from(value).toString("base64url");
-}
+const adminSessions = new Map();
 
-function createAdminToken(email, password) {
-  const now = Math.floor(Date.now() / 1000);
-  const header = b64(JSON.stringify({ alg: "HS256", typ: "JWT" }));
-  const payload = b64(JSON.stringify({
-    sub: String(email).toLowerCase(),
-    role: "admin",
-    iat: now,
-    exp: now + 60 * 60 * 8,
-  }));
-  const unsigned = header + "." + payload;
-  const signature = crypto.createHmac("sha256", String(password))
-    .update(unsigned)
-    .digest("base64url");
-  return unsigned + "." + signature;
+function createAdminToken(email) {
+  const token = crypto.randomBytes(32).toString("hex");
+  const now = Date.now();
+  for (const [existingToken, session] of adminSessions.entries()) {
+    if (session.expiresAt <= now) adminSessions.delete(existingToken);
+  }
+  adminSessions.set(token, {
+    email: String(email || "").trim().toLowerCase(),
+    expiresAt: now + 8 * 60 * 60 * 1000,
+  });
+  return token;
 }
 
 async function verifyAdminCredentials(email, password) {
   const cleanEmail = String(email || "").trim().toLowerCase();
   if (!cleanEmail || !password) return null;
-  const users = await apiRequest("/users?email=" + encodeURIComponent(cleanEmail));
-  if (!Array.isArray(users)) return null;
-  const user = users.find((entry) =>
-    String(entry.email || "").toLowerCase() === cleanEmail
-  );
-  if (
-    !user ||
-    String(user.role || "").toLowerCase() !== "admin" ||
-    String(user.password || "") !== String(password)
-  ) return null;
-  return user;
+  try {
+    const result = await apiRequest("/auth/login", {
+      method: "POST",
+      body: JSON.stringify({
+        email: cleanEmail,
+        password: String(password),
+        adminOnly: true,
+      }),
+    });
+    return result?.user || null;
+  } catch (error) {
+    if (error.status === 401 || error.status === 403) return null;
+    throw error;
+  }
 }
 
 async function verifyAdminSession(req) {
-  const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "");
-  const parts = token.split(".");
-  if (parts.length !== 3) return false;
-
-  let payload;
-  try {
-    payload = JSON.parse(Buffer.from(parts[1], "base64url").toString("utf8"));
-  } catch {
+  const token = String(req.headers.authorization || "").replace(/^Bearer\\s+/i, "");
+  if (!token) return false;
+  const session = adminSessions.get(token);
+  if (!session) return false;
+  if (session.expiresAt <= Date.now()) {
+    adminSessions.delete(token);
     return false;
   }
-  if (
-    payload.role !== "admin" ||
-    !payload.sub ||
-    Number(payload.exp || 0) <= Math.floor(Date.now() / 1000)
-  ) return false;
-
-  // Fetch the account so the signing key remains the current admin password.
-  const users = await apiRequest("/users?email=" + encodeURIComponent(payload.sub));
-  const account = Array.isArray(users)
-    ? users.find((entry) => String(entry.email || "").toLowerCase() === String(payload.sub).toLowerCase())
-    : null;
-  if (!account || String(account.role || "").toLowerCase() !== "admin" || !account.password) return false;
-
-  const unsigned = parts[0] + "." + parts[1];
-  const expected = crypto.createHmac("sha256", String(account.password))
-    .update(unsigned)
-    .digest();
-  const supplied = Buffer.from(parts[2], "base64url");
-  return supplied.length === expected.length && crypto.timingSafeEqual(supplied, expected);
+  return Boolean(session.email);
 }
 
 function parseCoupon(input) {
@@ -232,7 +210,7 @@ export default async function handler(req, res) {
       const user = await verifyAdminCredentials(body.email, body.password);
       if (!user) return send(res, 401, { message: "Admin email or password is incorrect." });
       return send(res, 200, {
-        token: createAdminToken(user.email, user.password),
+        token: createAdminToken(user.email),
         admin: { name: user.name || user.username || "Admin", email: user.email },
       });
     }
