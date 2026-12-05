@@ -93,8 +93,7 @@ async function verifyAdminSession(req) {
     Number(payload.exp || 0) <= Math.floor(Date.now() / 1000)
   ) return false;
 
-  const user = await verifyAdminCredentials(payload.sub, "__verify_only__").catch(() => null);
-  // Fetch the account directly so the signing key remains the current admin password.
+  // Fetch the account so the signing key remains the current admin password.
   const users = await apiRequest("/users?email=" + encodeURIComponent(payload.sub));
   const account = Array.isArray(users)
     ? users.find((entry) => String(entry.email || "").toLowerCase() === String(payload.sub).toLowerCase())
