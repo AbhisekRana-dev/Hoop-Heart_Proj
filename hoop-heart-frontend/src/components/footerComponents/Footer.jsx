@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import {
   FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaInstagram, FaFacebookF,
-  FaLinkedinIn, FaHeart, FaArrowRight, FaShieldAlt, FaTruck, FaUndoAlt,
+  FaLinkedinIn, FaShieldAlt, FaTruck, FaUndoAlt,
 } from "react-icons/fa";
 
 const Footer = () => {
@@ -50,7 +50,7 @@ const Footer = () => {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-3"><FaMapMarkerAlt className="mt-1 shrink-0 text-rose-400" /><span>Bengaluru, Karnataka</span></li>
               <li className="flex items-start gap-3"><FaPhoneAlt className="mt-1 shrink-0 text-blue-400" /><a href="tel:+918649845920" className="footer-link">8649845920 / 9002811724</a></li>
-              <li className="flex items-start gap-3"><FaEnvelope className="mt-1 shrink-0 text-blue-400" /><a href="mailto:rabhisek2030@gmail.com" className="footer-link break-all">rabhisek2030@gmail.com</a></li>
+              <li className="flex items-start gap-3"><FaEnvelope className="mt-1 shrink-0 text-blue-400" /><a href="mailto:r.abhisek2002@gmail.com" className="footer-link break-all">rabhisek2030@gmail.com</a></li>
             </ul>
             <div className="mt-5">
               <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">Follow Hoop & Heart</h4>
@@ -65,10 +65,8 @@ const Footer = () => {
       </div>
 
       <div className="border-t border-slate-800 bg-[#080e19]">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-center text-xs text-slate-500 sm:flex-row sm:px-6 sm:text-left lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-center px-4 py-5 text-center text-xs text-slate-500 sm:px-6 lg:px-8">
           <p>© {year} Hoop & Heart. All rights reserved.</p>
-          <p className="inline-flex items-center gap-1">Made with <FaHeart className="text-rose-500" /> for design lovers.</p>
-          <Link to="/customer-care" className="inline-flex items-center gap-1 font-semibold text-slate-400 transition hover:text-blue-300">Need help? Contact us <FaArrowRight /></Link>
         </div>
       </div>
 
