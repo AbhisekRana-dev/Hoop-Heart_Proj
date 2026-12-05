@@ -8,20 +8,24 @@ import {
 const Footer = () => {
   const year = new Date().getFullYear();
   return (
-    <footer className="hh-footer w-full border-t border-slate-800 bg-[#0b1220] text-slate-300">
+    <footer className="hh-footer w-full border-t border-[#503022] bg-[#100811] text-slate-300">
       <div className="mx-auto max-w-7xl px-4 pb-8 pt-10 sm:px-6 lg:px-8 lg:pt-14">
         <div className="grid grid-cols-2 gap-x-6 gap-y-9 sm:grid-cols-2 sm:gap-10 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
           <section className="col-span-2 lg:col-span-1">
-            <Link to="/" className="inline-flex items-center gap-3" aria-label="Abhira & Aura home">
-              <span aria-hidden="true" className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-[#c59a52] bg-gradient-to-br from-[#fff7e6] via-[#f1d9ad] to-[#c79b55] shadow-[0_3px_12px_rgba(0,0,0,0.18)]">
-                <span className="font-serif text-[15px] font-bold tracking-[-0.08em] text-[#4e351e]">A<span className="mx-[1px] text-[#9a6c2e]">&</span>A</span>
-              </span>
-              <span className="text-2xl font-extrabold tracking-tight text-white">Abhira <span className="text-[#c59a52]">&</span> Aura</span>
+            <Link to="/" className="inline-flex max-w-full items-center" aria-label="Abhira&Aura home">
+              <img
+                src="/abhira-aura-logo.svg"
+                alt="Abhira&Aura — The Art of Everyday Elegance"
+                width="1200"
+                height="330"
+                loading="lazy"
+                className="h-auto w-[min(100%,350px)] object-contain object-left"
+              />
             </Link>
-            <p className="mt-4 max-w-sm text-sm leading-6 text-slate-400">
+            <p className="mt-4 max-w-sm text-sm leading-6 text-[#d8c6b9]">
               Discover jewellery, thoughtful gifts and everyday finds chosen to make your style feel personal.
             </p>
-            <div className="mt-5 flex items-center gap-2 text-xs font-semibold text-slate-400">
+            <div className="mt-5 flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-400">
               <span className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1.5 text-emerald-300"><FaShieldAlt className="mr-1 inline" /> Secure shopping</span>
               <span className="rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1.5 text-blue-300"><FaTruck className="mr-1 inline" /> Tracked orders</span>
             </div>
@@ -43,19 +47,19 @@ const Footer = () => {
               <li><Link to="/orders" className="footer-link">Track my orders</Link></li>
               <li><Link to="/saved-address" className="footer-link">Delivery addresses</Link></li>
               <li><Link to="/customer-care" className="footer-link">Help & support</Link></li>
-              <li className="flex items-center gap-2 text-slate-400"><FaUndoAlt className="shrink-0 text-blue-400" /> Easy order assistance</li>
+              <li className="flex items-center gap-2 text-slate-400"><FaUndoAlt className="shrink-0 text-[#d6a85e]" /> Easy order assistance</li>
             </ul>
           </section>
 
           <section className="col-span-2 sm:col-span-1">
             <h3 className="mb-4 text-sm font-bold uppercase tracking-wider text-white">Get in touch</h3>
             <ul className="space-y-3 text-sm">
-              <li className="flex items-start gap-3"><FaMapMarkerAlt className="mt-1 shrink-0 text-rose-400" /><span>Bengaluru, Karnataka</span></li>
-              <li className="flex items-start gap-3"><FaPhoneAlt className="mt-1 shrink-0 text-blue-400" /><a href="tel:+918649845920" className="footer-link">8649845920 / 9002811724</a></li>
-              <li className="flex items-start gap-3"><FaEnvelope className="mt-1 shrink-0 text-blue-400" /><a href="mailto:r.abhisek2002@gmail.com" className="footer-link break-all">r.abhisek2002@gmail.com</a></li>
+              <li className="flex items-start gap-3"><FaMapMarkerAlt className="mt-1 shrink-0 text-[#d6a85e]" /><span>Bengaluru, Karnataka</span></li>
+              <li className="flex items-start gap-3"><FaPhoneAlt className="mt-1 shrink-0 text-[#d6a85e]" /><a href="tel:+918649845920" className="footer-link">8649845920 / 9002811724</a></li>
+              <li className="flex items-start gap-3"><FaEnvelope className="mt-1 shrink-0 text-[#d6a85e]" /><a href="mailto:r.abhisek2002@gmail.com" className="footer-link break-all">r.abhisek2002@gmail.com</a></li>
             </ul>
             <div className="mt-5">
-              <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">Follow Abhira & Aura</h4>
+              <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">Follow Abhira&Aura</h4>
               <div className="flex gap-2">
                 <Social href="https://www.instagram.com/abhisekrana_143/" label="Instagram"><FaInstagram /></Social>
                 <Social href="https://www.facebook.com/share/1DdirE6fMs/" label="Facebook"><FaFacebookF /></Social>
@@ -66,19 +70,19 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="border-t border-slate-800 bg-[#080e19]">
-        <div className="mx-auto flex max-w-7xl items-center justify-center px-4 py-5 text-center text-xs text-slate-500 sm:px-6 lg:px-8">
-          <p>© {year} Abhira & Aura. All rights reserved.</p>
+      <div className="border-t border-[#503022] bg-[#0a050b]">
+        <div className="mx-auto flex max-w-7xl items-center justify-center px-4 py-5 text-center text-xs text-[#bba99b] sm:px-6 lg:px-8">
+          <p>© {year} Abhira&Aura. All rights reserved.</p>
         </div>
       </div>
 
-      <style>{".footer-link{color:#94a3b8;transition:color .18s ease}.footer-link:hover{color:#93c5fd}.hh-footer a:focus-visible{outline:2px solid #60a5fa;outline-offset:3px;border-radius:4px}"}</style>
+      <style>{" .footer-link{color:#c5b4aa;transition:color .18s ease}.footer-link:hover{color:#e8c37d}.hh-footer a:focus-visible{outline:2px solid #e5bd72;outline-offset:3px;border-radius:4px}"}</style>
     </footer>
   );
 };
 
 function Social({ href, label, children }) {
-  return <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700 bg-slate-900 text-slate-300 transition hover:border-blue-400 hover:bg-blue-500/10 hover:text-blue-300">{children}</a>;
+  return <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#62432f] bg-[#1b101b] text-[#ead6b6] transition hover:border-[#d6a85e] hover:bg-[#321423] hover:text-white">{children}</a>;
 }
 
 export default Footer;
