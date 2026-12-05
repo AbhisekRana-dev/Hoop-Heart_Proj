@@ -300,7 +300,7 @@
 //                     dark:text-slate-400
 //                   "
 //                 >
-//                   Add a new product to your Hoop&Heart store
+//                   Add a new product to your Abhira & Aura store
 //                 </p>
 //               </div>
 //             </div>
@@ -1279,7 +1279,7 @@
 
 //                     "
 //                 >
-//                   Add a new product to your Hoop&Heart store
+//                   Add a new product to your Abhira & Aura store
 //                 </p>
 //               </div>
 //             </div>
@@ -2490,7 +2490,7 @@ const AddCourse = () => {
 
                     "
                 >
-                  Add a new product to your Hoop&Heart store
+                  Add a new product to your Abhira & Aura store
                 </p>
               </div>
             </div>
