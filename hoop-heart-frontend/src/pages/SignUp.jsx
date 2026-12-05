@@ -3023,9 +3023,13 @@ const SignUp = () => {
         ====================================================== */}
 
         <div className="signup-header">
-          <div className="signup-icon">
-            <FaUserPlus />
-          </div>
+          <img
+            src="/abhira-aura-logo.svg"
+            alt="Abhira&Aura — The Art of Everyday Elegance"
+            width="1200"
+            height="330"
+            style={{ width: "min(100%, 290px)", height: "auto", display: "block", margin: "0 auto 16px" }}
+          />
 
           <h1 className="signup-title">Create Account</h1>
 
