@@ -104,7 +104,7 @@ export const Orders = () => {
     Number(order.total ?? order.amount ?? order.totalAmount ?? 0);
 
   const getItemName = (item) =>
-    item.name || item.c_name || item.productName || "Hoop&Heart Product";
+    item.name || item.c_name || item.productName || "Abhira & Aura Product";
 
   const getItemPrice = (item) =>
     Number(item.unitPrice ?? item.c_price ?? item.price ?? 0);
