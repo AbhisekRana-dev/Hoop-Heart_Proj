@@ -24,7 +24,7 @@ function getReply(message) {
   const text = message.toLowerCase();
 
   if (/(hello|hi|hey|good morning|good evening)/.test(text)) {
-    return "Hello! Welcome to Hoop & Heart support. I can guide you with orders, delivery, returns, payments, coupons and addresses. What do you need help with?";
+    return "Hello! Welcome to Abhira & Aura support. I can guide you with orders, delivery, returns, payments, coupons and addresses. What do you need help with?";
   }
   if (/(track|order status|where.*order|my order|delivery status|dispatch)/.test(text)) {
     return "You can check your saved purchases and current order status in My Orders. Use the Order Support card above to open My Orders. Keep your order ID handy when contacting support.";
@@ -45,10 +45,10 @@ function getReply(message) {
     return "Delivery timing can depend on the destination and order. Check My Orders for the latest status. If the order has not moved or the expected delivery period has passed, email us with your order ID.";
   }
   if (/(contact|email|human|agent|person|support team|help)/.test(text)) {
-    return "You can reach the Hoop & Heart support team at " + SUPPORT_EMAIL + ". Include your order ID (if applicable) so the team can help you faster.";
+    return "You can reach the Abhira & Aura support team at " + SUPPORT_EMAIL + ". Include your order ID (if applicable) so the team can help you faster.";
   }
   if (/(thank|thanks)/.test(text)) {
-    return "You're welcome! Thank you for shopping with Hoop & Heart. Is there anything else I can help you with?";
+    return "You're welcome! Thank you for shopping with Abhira & Aura. Is there anything else I can help you with?";
   }
   return "I couldn't find a specific answer for that question yet. Please email " + SUPPORT_EMAIL + " with the details and your order ID (if applicable). Our support team can review it directly.";
 }
@@ -58,7 +58,7 @@ export default function HelpSupportChatbot() {
     {
       id: 1,
       sender: "bot",
-      text: "Hi there! 👋 I'm the Hoop & Heart Support Assistant. Ask me about orders, delivery, returns, payments, coupons or account addresses.",
+      text: "Hi there! 👋 I'm the Abhira & Aura Support Assistant. Ask me about orders, delivery, returns, payments, coupons or account addresses.",
     },
   ]);
   const [draft, setDraft] = useState("");
@@ -86,7 +86,7 @@ export default function HelpSupportChatbot() {
         <div className="flex min-w-0 items-center gap-3">
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-blue-500/15 text-xl text-blue-300"><FaRobot /></span>
           <div className="min-w-0">
-            <h2 className="truncate font-bold text-white">Hoop & Heart Assistant</h2>
+            <h2 className="truncate font-bold text-white">Abhira & Aura Assistant</h2>
             <p className="mt-0.5 flex items-center gap-1.5 text-xs text-slate-400"><span className="h-2 w-2 rounded-full bg-emerald-400"></span> Instant automated help</p>
           </div>
         </div>
@@ -129,7 +129,7 @@ export default function HelpSupportChatbot() {
 
         <div className="mt-4 flex flex-col gap-2 rounded-xl border border-slate-700/70 bg-slate-900/50 p-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-2 text-xs text-slate-400"><FaHeadset className="shrink-0 text-blue-300" /> Need a person? Email our support team.</div>
-          <a href={"mailto:" + SUPPORT_EMAIL + "?subject=" + encodeURIComponent("Hoop & Heart Support Request")} className="inline-flex items-center gap-2 break-all text-xs font-bold text-blue-300 hover:text-blue-200"><FaEnvelope /> {SUPPORT_EMAIL}</a>
+          <a href={"mailto:" + SUPPORT_EMAIL + "?subject=" + encodeURIComponent("Abhira & Aura Support Request")} className="inline-flex items-center gap-2 break-all text-xs font-bold text-blue-300 hover:text-blue-200"><FaEnvelope /> {SUPPORT_EMAIL}</a>
         </div>
         <p className="mt-3 text-center text-[11px] leading-5 text-slate-500">This assistant provides instant guidance. For account-specific decisions, our support team will review your email.</p>
       </div>
