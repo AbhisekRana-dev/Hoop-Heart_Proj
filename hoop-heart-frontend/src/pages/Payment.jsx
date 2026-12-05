@@ -36,7 +36,7 @@
 //   },
 //   {
 //     value: "giftcard",
-//     label: "Hoop&Heart Gift Card",
+//     label: "Abhira & Aura Gift Card",
 //     description: "Redeem your gift-card balance",
 //     icon: FaGift,
 //   },
@@ -74,7 +74,7 @@
 //       pn: "HoopAndHeartDemo",
 //       am: total.toFixed(2),
 //       cu: "INR",
-//       tn: "Hoop&Heart demo order",
+//       tn: "Abhira & Aura demo order",
 //     });
 //     return `upi://pay?${query.toString()}`;
 //   }, [total]);
@@ -169,7 +169,7 @@
 //       const labels = {
 //         upi: "UPI (Demo)",
 //         card: "Credit / Debit Card (Demo)",
-//         giftcard: "Hoop&Heart Gift Card",
+//         giftcard: "Abhira & Aura Gift Card",
 //         cod: "Cash on Delivery",
 //       };
 //       const paymentStatus = isCOD
@@ -284,7 +284,7 @@
 //           <section className="border-b border-slate-200 p-5 sm:p-8 lg:border-b-0 lg:border-r">
 //             <div className="mb-6">
 //               <p className="text-sm font-semibold uppercase tracking-wider text-blue-700">
-//                 Hoop&Heart
+//                 Abhira & Aura
 //               </p>
 //               <h1 className="mt-1 text-2xl font-bold sm:text-3xl">
 //                 Complete Payment
@@ -457,7 +457,7 @@
 //                 <div className="flex items-center gap-3">
 //                   <FaGift className="text-2xl text-blue-700" />
 //                   <div>
-//                     <h2 className="font-bold">Hoop&Heart Gift Card</h2>
+//                     <h2 className="font-bold">Abhira & Aura Gift Card</h2>
 //                     <p className="text-sm text-slate-500">
 //                       Validate a code in your local demo database.
 //                     </p>
@@ -689,7 +689,7 @@
 //   },
 //   {
 //     value: "giftcard",
-//     label: "Hoop&Heart Gift Card",
+//     label: "Abhira & Aura Gift Card",
 //     description: "Redeem your gift-card balance",
 //     icon: FaGift,
 //   },
@@ -822,7 +822,7 @@
 //       const labels = {
 //         upi: "UPI (Demo)",
 //         card: "Credit / Debit Card (Demo)",
-//         giftcard: "Hoop&Heart Gift Card",
+//         giftcard: "Abhira & Aura Gift Card",
 //         cod: "Cash on Delivery",
 //       };
 //       const paymentStatus = isCOD
@@ -951,7 +951,7 @@
 //           <section className="border-b border-slate-200 p-5 sm:p-8 lg:border-b-0 lg:border-r">
 //             <div className="mb-6">
 //               <p className="text-sm font-semibold uppercase tracking-wider text-blue-700">
-//                 Hoop&Heart
+//                 Abhira & Aura
 //               </p>
 //               <h1 className="mt-1 text-2xl font-bold sm:text-3xl">
 //                 Complete Payment
@@ -1126,7 +1126,7 @@
 //                 <div className="flex items-center gap-3">
 //                   <FaGift className="text-2xl text-blue-700" />
 //                   <div>
-//                     <h2 className="font-bold">Hoop&Heart Gift Card</h2>
+//                     <h2 className="font-bold">Abhira & Aura Gift Card</h2>
 //                     <p className="text-sm text-slate-500">
 //                       Validate a code in your local demo database.
 //                     </p>
@@ -1359,7 +1359,7 @@
 //   },
 //   {
 //     value: "giftcard",
-//     label: "Hoop&Heart Gift Card",
+//     label: "Abhira & Aura Gift Card",
 //     description: "Redeem your gift-card balance",
 //     icon: FaGift,
 //   },
@@ -1492,7 +1492,7 @@
 //       const labels = {
 //         upi: "UPI (Demo)",
 //         card: "Credit / Debit Card (Demo)",
-//         giftcard: "Hoop&Heart Gift Card",
+//         giftcard: "Abhira & Aura Gift Card",
 //         cod: "Cash on Delivery",
 //       };
 //       const paymentStatus = isCOD
@@ -1653,7 +1653,7 @@
 //           <section className="border-b border-slate-200 p-5 sm:p-8 lg:border-b-0 lg:border-r">
 //             <div className="mb-6">
 //               <p className="text-sm font-semibold uppercase tracking-wider text-blue-700">
-//                 Hoop&Heart
+//                 Abhira & Aura
 //               </p>
 //               <h1 className="mt-1 text-2xl font-bold sm:text-3xl">
 //                 Complete Payment
@@ -1828,7 +1828,7 @@
 //                 <div className="flex items-center gap-3">
 //                   <FaGift className="text-2xl text-blue-700" />
 //                   <div>
-//                     <h2 className="font-bold">Hoop&Heart Gift Card</h2>
+//                     <h2 className="font-bold">Abhira & Aura Gift Card</h2>
 //                     <p className="text-sm text-slate-500">
 //                       Validate a code in your local demo database.
 //                     </p>
@@ -2075,7 +2075,7 @@ const METHODS = [
   {
     value: "giftcard",
 
-    label: "Hoop&Heart Gift Card",
+    label: "Abhira & Aura Gift Card",
 
     description: "Redeem your gift-card balance",
 
@@ -2263,7 +2263,7 @@ export default function Payment() {
 
         card: "Credit / Debit Card (Demo)",
 
-        giftcard: "Hoop&Heart Gift Card",
+        giftcard: "Abhira & Aura Gift Card",
 
         cod: "Cash on Delivery",
       };
@@ -2509,7 +2509,7 @@ export default function Payment() {
           <section className="border-b border-slate-200 p-5 sm:p-8 lg:border-b-0 lg:border-r">
             <div className="mb-6">
               <p className="text-sm font-semibold uppercase tracking-wider text-blue-700">
-                Hoop&Heart
+                Abhira & Aura
               </p>
 
               <h1 className="mt-1 text-2xl font-bold sm:text-3xl">
@@ -2714,7 +2714,7 @@ export default function Payment() {
                   <FaGift className="text-2xl text-blue-700" />
 
                   <div>
-                    <h2 className="font-bold">Hoop&Heart Gift Card</h2>
+                    <h2 className="font-bold">Abhira & Aura Gift Card</h2>
 
                     <p className="text-sm text-slate-500">
                       Validate a code in your local demo database.
