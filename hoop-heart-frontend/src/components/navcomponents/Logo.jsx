@@ -6,17 +6,17 @@ const Logo = () => {
   return (
     <Link
       to="/"
-      aria-label="Go to Hoop&Heart Home"
+      aria-label="Go to Abhira & Aura Home"
       className="flex items-center gap-2 hover:opacity-90 transition-opacity"
     >
       <img
         src={logo}
-        alt="Hoop&Heart logo"
+        alt="Abhira & Aura logo"
         className="w-12 h-12 object-contain"
       />
 
       <span className="text-2xl font-bold text-blue-600 tracking-wide">
-        Hoop&Heart
+        Abhira & Aura
       </span>
     </Link>
   );
