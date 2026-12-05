@@ -79,9 +79,13 @@ export default function Success() {
             <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-emerald-500/15">
               <FaCheckCircle className="text-5xl text-emerald-400" />
             </div>
-            <p className="mt-5 text-sm font-semibold uppercase tracking-[0.18em] text-emerald-400">
-              Abhira & Aura
-            </p>
+            <img
+              src="/abhira-aura-logo.svg"
+              alt="Abhira&Aura — The Art of Everyday Elegance"
+              width="1200"
+              height="330"
+              className="mx-auto mb-4 h-auto w-[min(100%,330px)] object-contain"
+            />
             <h1 className="mt-2 text-2xl font-bold sm:text-3xl">
               {isCOD ? "Your order has been placed!" : "Order confirmation"}
             </h1>
