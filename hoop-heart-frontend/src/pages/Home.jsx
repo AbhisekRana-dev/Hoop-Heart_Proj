@@ -71,7 +71,7 @@ const Home = () => {
           <img
             key={currentBanner}
             src={banners[currentBanner]}
-            alt={`Hoop&Heart Banner ${currentBanner + 1}`}
+            alt={`Abhira & Aura Banner ${currentBanner + 1}`}
             draggable="false"
             className="absolute inset-0 w-full h-full object-contain sm:object-cover block transition-opacity duration-500 select-none cursor-pointer"
             onPointerDown={() => setIsBannerPressed(true)}
@@ -144,7 +144,7 @@ const Home = () => {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-8">
             <p className="text-pink-400 font-semibold text-sm uppercase tracking-widest">
-              Hoop&Heart
+              Abhira & Aura
             </p>
 
             <h2 className="mt-2 text-2xl sm:text-3xl md:text-4xl font-bold text-white">
@@ -192,7 +192,7 @@ const Home = () => {
                 Great Offers
               </h3>
               <p className="text-gray-400 text-sm leading-6">
-                Enjoy attractive deals and special offers on selected Hoop&Heart
+                Enjoy attractive deals and special offers on selected Abhira & Aura
                 products.
               </p>
             </div>
@@ -223,7 +223,7 @@ const Home = () => {
             <div className="relative max-w-3xl mx-auto text-center">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-pink-500/10 border border-pink-400/20 text-pink-300 text-sm font-semibold mb-5">
                 <span>♥</span>
-                Welcome to Hoop&Heart
+                Welcome to Abhira & Aura
               </div>
 
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight">
