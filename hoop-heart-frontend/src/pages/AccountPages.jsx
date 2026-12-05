@@ -2324,7 +2324,7 @@ import HelpSupportChatbot from "../components/HelpSupportChatbot";
 //         .footer{margin-top:36px;border-top:1px solid #e5e7eb;padding-top:14px;font-size:12px;color:#6b7280}
 //         @media print{body{margin:16mm}.no-print{display:none}}
 //       </style></head><body>
-//       <div class="top"><div><h1>Hoop&amp;Heart</h1><div class="muted">Order Invoice</div></div>
+//       <div class="top"><div><h1>Abhira &amp; Aura</h1><div class="muted">Order Invoice</div></div>
 //       <div style="text-align:right"><strong>Invoice / Order #${escapeHtml(orderNumber)}</strong><br/><span class="muted">${escapeHtml(getOrderDate(order))}</span></div></div>
 //       <div class="details">
 //         <div class="detail"><strong>Bill to</strong><br/>${escapeHtml(customer)}<br/>${escapeHtml(order?.email || order?.customerEmail || "")}</div>
@@ -2335,7 +2335,7 @@ import HelpSupportChatbot from "../components/HelpSupportChatbot";
 //       <h2>Order items</h2><table><thead><tr><th>Item</th><th class="number">Qty</th><th class="number">Price</th><th class="number">Amount</th></tr></thead>
 //       <tbody>${invoiceRows}</tbody></table>
 //       <div class="total">Total: ${formatMoney(getOrderTotal(order))}</div>
-//       <div class="footer">Thank you for shopping with Hoop&amp;Heart.</div>
+//       <div class="footer">Thank you for shopping with Abhira &amp; Aura.</div>
 //       <button class="no-print" onclick="window.print()" style="margin-top:20px;padding:10px 18px;background:#2563eb;color:white;border:0;border-radius:6px;cursor:pointer">Print / Save as PDF</button>
 //       </body></html>`);
 //     invoiceWindow.document.close();
@@ -4332,7 +4332,7 @@ export const Orders = () => {
           h2{break-after:avoid}
         }
       </style></head><body>
-      <div class="top"><div><h1>Hoop&amp;Heart</h1><div class="muted">Order Invoice</div></div>
+      <div class="top"><div><h1>Abhira &amp; Aura</h1><div class="muted">Order Invoice</div></div>
       <div style="text-align:right"><strong>Invoice / Order #${escapeHtml(orderNumber)}</strong><br/><span class="muted">${escapeHtml(getOrderDate(order))}</span></div></div>
       <div class="details">
         <div class="detail"><strong>Bill to</strong><br/>${escapeHtml(customer)}<br/>${escapeHtml(order?.email || order?.customerEmail || "")}</div>
@@ -4344,7 +4344,7 @@ export const Orders = () => {
       <h2>Order items</h2><table><thead><tr><th>Item</th><th class="number">Qty</th><th class="number">Price</th><th class="number">Amount</th></tr></thead>
       <tbody>${invoiceRows}</tbody></table>
       <div class="total">Total: ${formatMoney(getOrderTotal(order))}</div>
-      <div class="footer">Thank you for shopping with Hoop&amp;Heart.</div>
+      <div class="footer">Thank you for shopping with Abhira &amp; Aura.</div>
       <button class="no-print" onclick="window.print()" style="margin-top:20px;padding:10px 18px;background:#2563eb;color:white;border:0;border-radius:6px;cursor:pointer">Print / Save as PDF</button>
       </body></html>`);
     invoiceWindow.document.close();
