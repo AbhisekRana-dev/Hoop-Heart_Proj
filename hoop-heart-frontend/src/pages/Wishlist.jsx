@@ -6,7 +6,7 @@ import { useNavigate } from "react-router-dom";
 import { Auth } from "../context/AuthContext";
 import { CartContext } from "../context/CartContext";
 
-const API_URL = "https://hoop-heart-api.onrender.com";
+const API_URL = "https://abhira-aura-api.onrender.com";
 
 const Wishlist = () => {
   const { user } = useContext(Auth);
@@ -101,7 +101,7 @@ const Wishlist = () => {
           userId,
           productId: item.productId,
           c_name: item.c_name,
-          c_shop: item.c_shop || "Hoop&Heart",
+          c_shop: item.c_shop || "Abhira & Aura",
           c_collection: item.c_collection || "",
           c_price: Number(item.c_price || 0),
           c_mrp: Number(item.c_mrp || item.c_price || 0),
@@ -221,7 +221,7 @@ const Wishlist = () => {
 
                 <div className="p-5">
                   <p className="text-xs text-gray-500 dark:text-gray-400">
-                    {item.c_shop || "Hoop&Heart"}
+                    {item.c_shop || "Abhira & Aura"}
                   </p>
                   <h2 className="mt-1 text-lg font-bold text-gray-900 dark:text-white">
                     {item.c_name}
