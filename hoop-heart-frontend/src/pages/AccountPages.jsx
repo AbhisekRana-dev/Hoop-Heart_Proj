@@ -2310,7 +2310,7 @@
 //     }
 
 //     invoiceWindow.document
-//       .write(`<!doctype html><html><head><meta charset="utf-8" />
+//       .write(`<!doctype html><html><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
 //       <title>Invoice ${escapeHtml(orderNumber)}</title>
 //       <style>
 //         body{font-family:Arial,sans-serif;color:#1f2937;margin:32px;line-height:1.5}
@@ -4292,15 +4292,37 @@ export const Orders = () => {
       .write(`<!doctype html><html><head><meta charset="utf-8" />
       <title>Invoice ${escapeHtml(orderNumber)}</title>
       <style>
-        body{font-family:Arial,sans-serif;color:#1f2937;margin:32px;line-height:1.5}
-        .top{display:flex;justify-content:space-between;gap:20px;border-bottom:2px solid #2563eb;padding-bottom:18px}
-        h1{margin:0;color:#1d4ed8}h2{font-size:18px;margin-top:28px}
-        .muted{color:#6b7280;font-size:13px}.details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
-        .detail{background:#f8fafc;padding:12px;border-radius:8px}table{width:100%;border-collapse:collapse;margin-top:12px}
-        th,td{border-bottom:1px solid #e5e7eb;padding:12px 8px;text-align:left}th{background:#f3f4f6}
-        .number{text-align:right;white-space:nowrap}.total{text-align:right;font-size:20px;font-weight:bold;margin-top:20px}
-        .footer{margin-top:36px;border-top:1px solid #e5e7eb;padding-top:14px;font-size:12px;color:#6b7280}
-        @media print{body{margin:16mm}.no-print{display:none}}
+        @page{size:A4;margin:14mm}
+        *{box-sizing:border-box}
+        html,body{width:100%;min-width:0;margin:0;padding:0}
+        body{font-family:Arial,sans-serif;color:#1f2937;max-width:900px;margin:0 auto;padding:24px;line-height:1.5;background:#fff}
+        .top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;border-bottom:2px solid #2563eb;padding-bottom:18px}
+        h1{margin:0;color:#1d4ed8;font-size:28px}h2{font-size:18px;margin-top:28px}
+        .muted{color:#6b7280;font-size:13px}.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+        .detail{min-width:0;background:#f8fafc;padding:12px;border-radius:8px;overflow-wrap:anywhere}
+        table{width:100%;border-collapse:collapse;margin-top:12px;table-layout:auto}
+        th,td{border-bottom:1px solid #e5e7eb;padding:12px 8px;text-align:left;overflow-wrap:anywhere}th{background:#f3f4f6}
+        .number{text-align:right;white-space:nowrap}.total{text-align:right;font-size:20px;font-weight:bold;margin-top:20px;overflow-wrap:anywhere}
+        .footer{margin-top:28px;border-top:1px solid #e5e7eb;padding-top:14px;font-size:12px;color:#6b7280}
+        .no-print{margin-top:20px;padding:11px 18px;background:#2563eb;color:#fff;border:0;border-radius:8px;font-weight:700;cursor:pointer}
+        @media screen and (max-width:600px){
+          body{padding:16px;font-size:14px}
+          .top{display:block}
+          .top>div:last-child{text-align:left!important;margin-top:12px}
+          h1{font-size:23px}
+          .details{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:14px}
+          .detail{padding:10px}
+          h2{margin-top:20px}
+          th,td{padding:9px 5px;font-size:12px}
+          .number{white-space:nowrap}
+          .total{font-size:18px}
+        }
+        @media print{
+          body{max-width:none;margin:0;padding:0;font-size:11px}
+          .no-print{display:none!important}
+          .detail,table,tr{break-inside:avoid}
+          h2{break-after:avoid}
+        }
       </style></head><body>
       <div class="top"><div><h1>Hoop&amp;Heart</h1><div class="muted">Order Invoice</div></div>
       <div style="text-align:right"><strong>Invoice / Order #${escapeHtml(orderNumber)}</strong><br/><span class="muted">${escapeHtml(getOrderDate(order))}</span></div></div>
