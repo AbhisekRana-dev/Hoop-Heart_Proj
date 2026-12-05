@@ -9,6 +9,7 @@ import {
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { deflateRawSync } from "node:zlib";
+import { spawnSync } from "node:child_process";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const frontendRoot = path.resolve(scriptDir, "..");
@@ -16,6 +17,16 @@ const repoRoot = path.resolve(frontendRoot, "..");
 const outputDir = path.join(frontendRoot, "public", "downloads");
 const outputFile = path.join(outputDir, "Hoop-Heart-Project.zip");
 const archiveRoot = "Hoop-Heart_Proj/";
+
+// Keep package.json and package-lock.json aligned in the downloadable archive.
+const lockSync = spawnSync(
+  "npm",
+  ["install", "--package-lock-only", "--ignore-scripts", "--no-audit", "--no-fund"],
+  { cwd: frontendRoot, stdio: "inherit" },
+);
+if (lockSync.status !== 0) {
+  throw new Error("Could not synchronize hoop-heart-frontend/package-lock.json.");
+}
 
 const excludedDirs = new Set([
   ".git",
