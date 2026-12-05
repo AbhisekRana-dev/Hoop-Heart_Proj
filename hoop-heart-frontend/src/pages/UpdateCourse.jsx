@@ -543,7 +543,7 @@ const UpdateCourse = () => {
       try {
         setLoading(true);
         const response = await axios.get(
-          `https://hoop-heart-api.onrender.com/course/${id}`,
+          `https://abhira-aura-api.onrender.com/course/${id}`,
         );
         const data = response.data;
 
@@ -638,7 +638,7 @@ const UpdateCourse = () => {
 
       const images = [...new Set([c_img.trim(), ...extraImages])];
 
-      await axios.put(`https://hoop-heart-api.onrender.com/course/${id}`, {
+      await axios.put(`https://abhira-aura-api.onrender.com/course/${id}`, {
         id,
         c_name: c_name.trim(),
         c_shop: c_shop.trim(),
