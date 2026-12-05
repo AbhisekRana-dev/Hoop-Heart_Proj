@@ -50,7 +50,7 @@ const Footer = () => {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-3"><FaMapMarkerAlt className="mt-1 shrink-0 text-rose-400" /><span>Bengaluru, Karnataka</span></li>
               <li className="flex items-start gap-3"><FaPhoneAlt className="mt-1 shrink-0 text-blue-400" /><a href="tel:+918649845920" className="footer-link">8649845920 / 9002811724</a></li>
-              <li className="flex items-start gap-3"><FaEnvelope className="mt-1 shrink-0 text-blue-400" /><a href="mailto:r.abhisek2002@gmail.com" className="footer-link break-all">rabhisek2030@gmail.com</a></li>
+              <li className="flex items-start gap-3"><FaEnvelope className="mt-1 shrink-0 text-blue-400" /><a href="mailto:r.abhisek2002@gmail.com" className="footer-link break-all">r.abhisek2002@gmail.com</a></li>
             </ul>
             <div className="mt-5">
               <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">Follow Hoop & Heart</h4>
