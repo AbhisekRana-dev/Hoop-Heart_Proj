@@ -429,32 +429,20 @@ const Login = () => {
         {/* HEADER */}
 
         <div className="text-center mb-5">
-          <div
-            className="
-              w-11
-              h-11
-              mx-auto
-              mb-2
-              rounded-full
-              bg-[#EEF4FF]
-              dark:bg-[#1d2b43]
-              border
-              border-[#D6E3FF]
-              dark:border-[#3B5B92]
-              flex
-              items-center
-              justify-center
-            "
-          >
-            <FaSignInAlt className="text-blue-600 text-base" />
-          </div>
+          <img
+            src="/abhira-aura-logo.svg"
+            alt="Abhira&Aura — The Art of Everyday Elegance"
+            width="1200"
+            height="330"
+            className="mx-auto mb-3 h-auto w-[min(100%,280px)] object-contain"
+          />
 
           <h1 className="text-2xl font-bold text-[#172033] dark:text-white">
             Login
           </h1>
 
           <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-            Login to your Abhira & Aura account.
+            Login to your Abhira&Aura account.
           </p>
         </div>
 
