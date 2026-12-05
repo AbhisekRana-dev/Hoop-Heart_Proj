@@ -94,7 +94,7 @@ async function verifyAdminCredentials(email, password) {
 
 export default async function handler(req, res) {
   const origin = String(req.headers.origin || "");
-  if (!origin || origin === "https://hoop-heart-proj.vercel.app" || (origin.startsWith("https://") && origin.endsWith(".vercel.app"))) {
+  if (!origin || origin === "https://abhira-aura.vercel.app" || (origin.startsWith("https://") && origin.endsWith(".vercel.app"))) {
     res.setHeader("Access-Control-Allow-Origin", origin || "*");
     res.setHeader("Vary", "Origin");
   }
