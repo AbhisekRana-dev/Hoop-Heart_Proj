@@ -33,7 +33,7 @@
 // // //     id: `guest-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`,
 // // //     productId: String(product.productId || product.id),
 // // //     c_name: product.c_name || "Product",
-// // //     c_shop: product.c_shop || "Hoop&Heart",
+// // //     c_shop: product.c_shop || "Abhira & Aura",
 // // //     c_collection: product.c_collection || "",
 // // //     c_price: Number(product.c_price || 0),
 // // //     c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -164,7 +164,7 @@
 // // //         id: Date.now().toString(),
 // // //         productId,
 // // //         c_name: product.c_name || "Product",
-// // //         c_shop: product.c_shop || "Hoop&Heart",
+// // //         c_shop: product.c_shop || "Abhira & Aura",
 // // //         c_collection: product.c_collection || "",
 // // //         c_price: Number(product.c_price || 0),
 // // //         c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -354,7 +354,7 @@
 // // //         userId,
 // // //         productId,
 // // //         c_name: product.c_name || "Product",
-// // //         c_shop: product.c_shop || "Hoop&Heart",
+// // //         c_shop: product.c_shop || "Abhira & Aura",
 // // //         c_collection: product.c_collection || "",
 // // //         c_price: Number(product.c_price || 0),
 // // //         c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -568,7 +568,7 @@
 // // //         productId,
 
 // // //         c_name: product.c_name || "Product",
-// // //         c_shop: product.c_shop || "Hoop&Heart",
+// // //         c_shop: product.c_shop || "Abhira & Aura",
 // // //         c_collection: product.c_collection || "",
 
 // // //         c_price: Number(product.c_price || 0),
@@ -815,7 +815,7 @@
 
 // // //         c_name: product.c_name || "Product",
 
-// // //         c_shop: product.c_shop || "Hoop&Heart",
+// // //         c_shop: product.c_shop || "Abhira & Aura",
 
 // // //         c_collection: product.c_collection || "",
 
@@ -1082,7 +1082,7 @@
 
 // //         c_name: product.c_name || "Product",
 
-// //         c_shop: product.c_shop || "Hoop&Heart",
+// //         c_shop: product.c_shop || "Abhira & Aura",
 
 // //         c_collection: product.c_collection || "",
 
@@ -1407,7 +1407,7 @@
 //               ...item,
 //               productId: String(product.id),
 //               c_name: item.c_name || product.c_name || "Product",
-//               c_shop: item.c_shop || product.c_shop || "Hoop&Heart",
+//               c_shop: item.c_shop || product.c_shop || "Abhira & Aura",
 //               c_collection: item.c_collection || product.c_collection || "",
 //               c_price: Number(item.c_price ?? product.c_price ?? 0),
 //               c_mrp: Number(
@@ -1597,7 +1597,7 @@
 //         userId,
 //         productId,
 //         c_name: latestProduct.c_name || "Product",
-//         c_shop: latestProduct.c_shop || "Hoop&Heart",
+//         c_shop: latestProduct.c_shop || "Abhira & Aura",
 //         c_collection: latestProduct.c_collection || "",
 //         c_price: Number(latestProduct.c_price || 0),
 //         c_mrp: Number(latestProduct.c_mrp || latestProduct.c_price || 0),
@@ -1752,7 +1752,7 @@ import React, {
 import axios from "axios";
 import { Auth } from "./AuthContext";
 
-const API_URL = "https://hoop-heart-api.onrender.com";
+const API_URL = "https://abhira-aura-api.onrender.com";
 const DEFAULT_STOCK = 10;
 
 export const CartContext = createContext(null);
@@ -2196,7 +2196,7 @@ const CartProvider = ({ children }) => {
         userId,
         productId,
         c_name: latestProduct.c_name || "Product",
-        c_shop: latestProduct.c_shop || "Hoop&Heart",
+        c_shop: latestProduct.c_shop || "Abhira & Aura",
         c_collection: latestProduct.c_collection || "",
         c_price: Number(latestProduct.c_price || 0),
         c_mrp: Number(latestProduct.c_mrp || latestProduct.c_price || 0),
