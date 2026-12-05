@@ -1,6 +1,7 @@
 "use strict";
-const crypto = require("node:crypto");
-const { Pool } = require("pg");
+import crypto from "node:crypto";
+import pg from "pg";
+const { Pool } = pg;
 
 const DATABASE_URL = process.env.DATABASE_URL;
 const ADMIN_SECRET = process.env.COUPON_ADMIN_SECRET;
@@ -90,7 +91,7 @@ async function verifyAdminCredentials(email, password) {
   return user;
 }
 
-module.exports = async function handler(req, res) {
+export default async function handler(req, res) {
   const origin = String(req.headers.origin || "");
   if (!origin || origin === "https://hoop-heart-proj.vercel.app" || (origin.startsWith("https://") && origin.endsWith(".vercel.app"))) {
     res.setHeader("Access-Control-Allow-Origin", origin || "*");
