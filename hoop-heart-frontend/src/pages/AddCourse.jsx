@@ -2195,7 +2195,7 @@ const AddCourse = () => {
         c_imgs: finalImages,
       };
 
-      await axios.post("https://abhira-aura-api.onrender.com", product);
+      await axios.post("https://abhira-aura-api.onrender.com/course", product);
 
       toast.success("Product added successfully");
 
