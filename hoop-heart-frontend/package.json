@@ -1,5 +1,5 @@
 {
-  "name": "hoop-heart-management",
+  "name": "abhira-aura-storefront",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -37,7 +37,7 @@
     "globals": "^17.4.0",
     "vite": "^8.0.1"
   },
-  "description": "Hoop & Heart Management frontend application",
+  "description": "Abhira & Aura online store",
   "main": "eslint.config.js",
   "keywords": [],
   "author": "",
