@@ -13,7 +13,7 @@ const Footer = () => {
         <div className="grid grid-cols-2 gap-x-6 gap-y-9 sm:grid-cols-2 sm:gap-10 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
           <section className="col-span-2 lg:col-span-1">
             <Link to="/" className="inline-flex items-center gap-3" aria-label="Hoop and Heart home">
-              <img src="/hoopLogo.png" alt="Hoop & Heart" className="h-12 w-12 rounded-xl border border-slate-700 bg-white object-contain p-1" />
+              <img src="/hoopLogo.png" alt="Abhira & Aura" className="h-12 w-12 rounded-xl border border-slate-700 bg-white object-contain p-1" />
               <span className="text-2xl font-extrabold tracking-tight text-white">Hoop<span className="text-blue-400">&</span>Heart</span>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-6 text-slate-400">
@@ -53,7 +53,7 @@ const Footer = () => {
               <li className="flex items-start gap-3"><FaEnvelope className="mt-1 shrink-0 text-blue-400" /><a href="mailto:r.abhisek2002@gmail.com" className="footer-link break-all">r.abhisek2002@gmail.com</a></li>
             </ul>
             <div className="mt-5">
-              <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">Follow Hoop & Heart</h4>
+              <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">Follow Abhira & Aura</h4>
               <div className="flex gap-2">
                 <Social href="https://www.instagram.com/abhisekrana_143/" label="Instagram"><FaInstagram /></Social>
                 <Social href="https://www.facebook.com/share/1DdirE6fMs/" label="Facebook"><FaFacebookF /></Social>
@@ -66,7 +66,7 @@ const Footer = () => {
 
       <div className="border-t border-slate-800 bg-[#080e19]">
         <div className="mx-auto flex max-w-7xl items-center justify-center px-4 py-5 text-center text-xs text-slate-500 sm:px-6 lg:px-8">
-          <p>© {year} Hoop & Heart. All rights reserved.</p>
+          <p>© {year} Abhira & Aura. All rights reserved.</p>
         </div>
       </div>
 
