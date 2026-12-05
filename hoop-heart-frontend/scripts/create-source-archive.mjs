@@ -15,8 +15,8 @@ const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const frontendRoot = path.resolve(scriptDir, "..");
 const repoRoot = path.resolve(frontendRoot, "..");
 const outputDir = path.join(frontendRoot, "public", "downloads");
-const outputFile = path.join(outputDir, "Hoop-Heart-Project.zip");
-const archiveRoot = "Hoop-Heart_Proj/";
+const outputFile = path.join(outputDir, "Abhira-Aura-Project.zip");
+const archiveRoot = "Abhira_Aura/";
 
 // Keep package.json and package-lock.json aligned in the downloadable archive.
 const lockSync = spawnSync(
@@ -37,7 +37,7 @@ const excludedDirs = new Set([
   "downloads",
 ]);
 const notes = [
-  "Hoop & Heart source package",
+  "Abhira & Aura source package",
   "",
   "This ZIP was generated from the GitHub master branch during the Vercel production build.",
   "Generated dependency folders, local environment files, deployment caches and live user records are not included.",
