@@ -25,6 +25,7 @@ import {
   FaSearch,
   FaBars,
   FaTimes,
+  FaTicketAlt,
 } from "react-icons/fa";
 
 const NavContainer = () => {
@@ -834,6 +835,17 @@ const NavContainer = () => {
             </Link>
           )}
 
+          {isAdmin && (
+            <Link
+              to="/admin/coupons"
+              className="hoop-nav-link"
+              onClick={() => setAccountOpen(false)}
+            >
+              <FaTicketAlt />
+              <span>Coupons</span>
+            </Link>
+          )}
+
           {/* CART */}
 
           {isNormalUser && (
@@ -1038,6 +1050,16 @@ const NavContainer = () => {
                 onClick={() => setMobileMenuOpen(false)}
               >
                 Add Product
+              </Link>
+            )}
+
+            {isAdmin && (
+              <Link
+                to="/admin/coupons"
+                className="hoop-mobile-menu-link"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                <FaTicketAlt /> Manage Coupons
               </Link>
             )}
 
