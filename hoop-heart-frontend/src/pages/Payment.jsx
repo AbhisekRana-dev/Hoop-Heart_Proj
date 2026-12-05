@@ -2352,7 +2352,11 @@ export default function Payment() {
 
         deliveryCharge: Number(totals.delivery || 0),
 
-        giftCardDiscount: Number(totals.couponDiscount || 0),
+        couponId: String(totals.couponId || ""),
+        couponCode: String(totals.couponCode || ""),
+        couponDiscount: Number(totals.couponDiscount || 0),
+
+        giftCardDiscount: isGift ? Number(giftInfo?.appliedAmount || total) : 0,
 
         total,
 
@@ -2368,6 +2372,27 @@ export default function Payment() {
       };
 
       const response = await axios.post(`${API_URL}/orders`, order);
+
+      if (order.couponId && response.data?.id) {
+        try {
+          const couponResponse = await fetch("/api/coupons", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              action: "redeem",
+              id: order.couponId,
+              code: order.couponCode,
+              orderId: String(response.data.id),
+            }),
+          });
+          if (!couponResponse.ok) {
+            const couponError = await couponResponse.json().catch(() => ({}));
+            console.warn("Coupon redemption count not updated:", couponError.message);
+          }
+        } catch (couponError) {
+          console.warn("Coupon redemption count not updated:", couponError);
+        }
+      }
 
       if (isGift && giftInfo?.id != null) {
         await axios.patch(`${API_URL}/giftCards/${giftInfo.id}`, {
