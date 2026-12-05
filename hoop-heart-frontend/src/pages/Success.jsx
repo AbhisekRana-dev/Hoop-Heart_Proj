@@ -32,7 +32,7 @@ const METHOD_DETAILS = {
     note: "Card payment status must be confirmed by your payment provider.",
   },
   giftcard: {
-    label: "Hoop&Heart Gift Card",
+    label: "Abhira & Aura Gift Card",
     icon: FaGift,
     note: "Your gift-card redemption is shown here for your order record.",
   },
@@ -80,7 +80,7 @@ export default function Success() {
               <FaCheckCircle className="text-5xl text-emerald-400" />
             </div>
             <p className="mt-5 text-sm font-semibold uppercase tracking-[0.18em] text-emerald-400">
-              Hoop&Heart
+              Abhira & Aura
             </p>
             <h1 className="mt-2 text-2xl font-bold sm:text-3xl">
               {isCOD ? "Your order has been placed!" : "Order confirmation"}
