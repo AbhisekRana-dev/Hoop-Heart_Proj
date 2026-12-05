@@ -1,6 +1,7 @@
 // // import React, { useEffect, useState } from "react";
 
 // // import { useLocation, useNavigate } from "react-router-dom";
+import HelpSupportChatbot from "../components/HelpSupportChatbot";
 
 // // import {
 // //   FaArrowLeft,
@@ -3366,6 +3367,8 @@ import {
   FaUserCircle,
   FaHeart,
   FaHeadset,
+  FaEnvelope,
+  FaUndoAlt,
 } from "react-icons/fa";
 
 import toast from "react-hot-toast";
@@ -5318,58 +5321,85 @@ export const SavedAddresses = () => {
 
 export const CustomerCare = () => {
   const navigate = useNavigate();
+  const supportEmail = "r.abhisek2002@gmail.com";
+  const returnEmail = "mailto:" + supportEmail + "?subject=" + encodeURIComponent("Hoop & Heart - Return or Refund Request");
+  const generalEmail = "mailto:" + supportEmail + "?subject=" + encodeURIComponent("Hoop & Heart - General Support");
 
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-[#0f172a] px-4 py-8 transition-colors duration-300">
-      <div className="max-w-5xl mx-auto">
-        <button
-          onClick={() => navigate(-1)}
-          className="flex items-center gap-2 text-blue-600 dark:text-blue-400 font-semibold mb-6"
-        >
-          <FaArrowLeft />
-          Back
-        </button>
-
-        <div className="bg-white dark:bg-[#172033] rounded-2xl shadow-sm p-6">
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
-            Customer Care
-          </h1>
-
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
-            We are here to help you.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
-            <div className="bg-blue-50 dark:bg-blue-500/10 rounded-xl p-5">
-              <h3 className="font-bold text-gray-900 dark:text-white">
-                Order Support
-              </h3>
-
-              <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
-                Get help with your orders and delivery.
+    <div className="min-h-screen w-full bg-transparent py-1 transition-colors duration-300">
+      <div className="mx-auto w-full max-w-6xl space-y-6">
+        <section className="relative overflow-hidden rounded-3xl border border-slate-700/80 bg-gradient-to-br from-[#17263d] via-[#172033] to-[#111827] p-5 shadow-xl shadow-black/10 sm:p-7 lg:p-8">
+          <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-blue-500/10 blur-3xl"></div>
+          <div className="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+            <div className="max-w-2xl">
+              <span className="inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/10 px-3 py-1.5 text-[11px] font-bold tracking-[0.16em] text-blue-300">
+                <FaHeadset /> CUSTOMER SUPPORT
+              </span>
+              <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">How can we help?</h1>
+              <p className="mt-2 max-w-xl text-sm leading-6 text-slate-300 sm:text-base">
+                Find quick answers about your orders, delivery, returns and payments — or contact our support team directly.
               </p>
             </div>
+            <a
+              href={generalEmail}
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-blue-950/30 transition hover:-translate-y-0.5 hover:bg-blue-500"
+            >
+              <FaEnvelope /> Email support
+            </a>
+          </div>
+        </section>
 
-            <div className="bg-red-50 dark:bg-red-500/10 rounded-xl p-5">
-              <h3 className="font-bold text-gray-900 dark:text-white">
-                Returns
-              </h3>
+        <section className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
+          <button
+            type="button"
+            onClick={() => navigate("/orders")}
+            className="group flex min-h-[176px] flex-col items-start rounded-2xl border border-blue-400/20 bg-[#14243b] p-5 text-left transition duration-200 hover:-translate-y-1 hover:border-blue-400/50 hover:bg-[#182c48] hover:shadow-lg hover:shadow-blue-950/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+          >
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-500/15 text-xl text-blue-300"><FaShoppingBag /></span>
+            <span className="mt-4 text-lg font-bold text-white">Order support</span>
+            <span className="mt-1 text-sm leading-6 text-slate-400">View your purchases, order status and invoice details.</span>
+            <span className="mt-auto pt-4 text-sm font-bold text-blue-300">View my orders <span aria-hidden="true">→</span></span>
+          </button>
 
-              <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
-                Get assistance with returns and refunds.
-              </p>
-            </div>
+          <a
+            href={returnEmail}
+            className="group flex min-h-[176px] flex-col items-start rounded-2xl border border-rose-400/20 bg-[#2b2030] p-5 text-left transition duration-200 hover:-translate-y-1 hover:border-rose-400/50 hover:bg-[#352438] hover:shadow-lg hover:shadow-rose-950/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-400"
+          >
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-rose-500/15 text-xl text-rose-300"><FaUndoAlt /></span>
+            <span className="mt-4 text-lg font-bold text-white">Returns & refunds</span>
+            <span className="mt-1 text-sm leading-6 text-slate-300">Send a request about a return, refund, exchange or item issue.</span>
+            <span className="mt-auto pt-4 text-sm font-bold text-rose-300">Contact returns team <span aria-hidden="true">→</span></span>
+          </a>
 
-            <div className="bg-green-50 dark:bg-green-500/10 rounded-xl p-5">
-              <h3 className="font-bold text-gray-900 dark:text-white">
-                General Help
-              </h3>
+          <a
+            href={generalEmail}
+            className="group flex min-h-[176px] flex-col items-start rounded-2xl border border-emerald-400/20 bg-[#14312f] p-5 text-left transition duration-200 hover:-translate-y-1 hover:border-emerald-400/50 hover:bg-[#183b37] hover:shadow-lg hover:shadow-emerald-950/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+          >
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-xl text-emerald-300"><FaEnvelope /></span>
+            <span className="mt-4 text-lg font-bold text-white">General help</span>
+            <span className="mt-1 text-sm leading-6 text-slate-300">Ask us about products, your account or anything else.</span>
+            <span className="mt-auto pt-4 text-sm font-bold text-emerald-300">Send an email <span aria-hidden="true">→</span></span>
+          </a>
+        </section>
 
-              <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
-                Contact us for general shopping support.
-              </p>
+        <section className="flex flex-col gap-3 rounded-2xl border border-slate-700/80 bg-[#172033] p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
+          <div className="flex min-w-0 items-start gap-3">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-300"><FaEnvelope /></span>
+            <div className="min-w-0">
+              <h2 className="font-bold text-white">Prefer email support?</h2>
+              <p className="mt-1 text-sm text-slate-400">Send your question and include your order ID when applicable.</p>
+              <a href={generalEmail} className="mt-2 inline-block break-all text-sm font-bold text-blue-300 hover:text-blue-200">{supportEmail}</a>
             </div>
           </div>
+          <a href={generalEmail} className="inline-flex shrink-0 items-center justify-center rounded-xl border border-blue-400/30 px-4 py-2.5 text-sm font-bold text-blue-300 transition hover:bg-blue-500/10">Write to us</a>
+        </section>
+
+        <div className="space-y-3">
+          <div>
+            <h2 className="text-xl font-extrabold text-white sm:text-2xl">Chat with our assistant</h2>
+            <p className="mt-1 text-sm text-slate-400">Get instant guidance, or email our team for help with a specific order.</p>
+          </div>
+          <HelpSupportChatbot />
         </div>
       </div>
     </div>
