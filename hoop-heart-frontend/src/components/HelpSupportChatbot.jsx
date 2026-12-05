@@ -27,7 +27,7 @@ function getReply(message) {
     return "Hello! Welcome to Hoop & Heart support. I can guide you with orders, delivery, returns, payments, coupons and addresses. What do you need help with?";
   }
   if (/(track|order status|where.*order|my order|delivery status|dispatch)/.test(text)) {
-    return "You can check your saved purchases and current order status in My Orders. Open the My Orders page using the button below. Keep your order ID handy when contacting support.";
+    return "You can check your saved purchases and current order status in My Orders. Use the Order Support card above to open My Orders. Keep your order ID handy when contacting support.";
   }
   if (/(return|refund|exchange|damaged|wrong item|defective)/.test(text)) {
     return "For a return, refund, exchange or a damaged/wrong item, email our support team with your order ID, item name and a short description. Add clear photos when the issue is about the item received. Our team will review your request and reply by email.";
