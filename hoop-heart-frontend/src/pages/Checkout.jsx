@@ -5,7 +5,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { Auth } from "../context/AuthContext";
 import { FaArrowLeft, FaMapMarkerAlt, FaShoppingBag, FaTag, FaShieldAlt, FaCheckCircle, FaTimes } from "react-icons/fa";
 
-const API = "https://hoop-heart-api.onrender.com";
+const API = "https://abhira-aura-api.onrender.com";
 const money = (value) => "₹" + Number(value || 0).toLocaleString("en-IN", { maximumFractionDigits: 2 });
 
 export default function Checkout() {
