@@ -97,7 +97,11 @@ export default function AdminCoupons() {
     try {
       setSaving(true);
       await callApi(editingId ? "PUT" : "POST", {
-        ...form, action: editingId ? "update" : "create", ...(editingId ? { id: editingId } : {}),
+        ...form,
+        startsAt: form.startsAt ? new Date(form.startsAt).toISOString() : "",
+        expiresAt: form.expiresAt ? new Date(form.expiresAt).toISOString() : "",
+        action: editingId ? "update" : "create",
+        ...(editingId ? { id: editingId } : {}),
       });
       toast.success(editingId ? "Coupon updated." : "Coupon published.");
       setShowForm(false); setEditingId(""); setForm(emptyForm);
@@ -113,7 +117,7 @@ export default function AdminCoupons() {
         description: coupon.description, discountType: coupon.discountType,
         discountValue: coupon.discountValue, maxDiscount: coupon.maxDiscount ?? "",
         minOrder: coupon.minOrder, usageLimit: coupon.usageLimit ?? "",
-        startsAt: toLocal(coupon.startsAt), expiresAt: toLocal(coupon.expiresAt), active: !coupon.active,
+        startsAt: coupon.startsAt || "", expiresAt: coupon.expiresAt || "", active: !coupon.active,
       });
       toast.success(coupon.active ? "Coupon paused." : "Coupon activated.");
       await refresh();
