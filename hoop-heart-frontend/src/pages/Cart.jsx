@@ -474,7 +474,7 @@
 //           userId,
 //           productId,
 //           c_name: item.c_name,
-//           c_shop: item.c_shop || "Hoop&Heart",
+//           c_shop: item.c_shop || "Abhira & Aura",
 //           c_collection: item.c_collection || "",
 //           c_price: Number(item.c_price || 0),
 //           c_mrp: Number(item.c_mrp || item.c_price || 0),
@@ -532,7 +532,7 @@
 //           userId,
 //           productId,
 //           c_name: item.c_name,
-//           c_shop: item.c_shop || "Hoop&Heart",
+//           c_shop: item.c_shop || "Abhira & Aura",
 //           c_collection: item.c_collection || "",
 //           c_price: Number(item.c_price || 0),
 //           c_mrp: Number(item.c_mrp || item.c_price || 0),
@@ -624,7 +624,7 @@
 //           userId,
 //           productId,
 //           c_name: item.c_name,
-//           c_shop: item.c_shop || "Hoop&Heart",
+//           c_shop: item.c_shop || "Abhira & Aura",
 //           c_collection: item.c_collection || "",
 //           c_price: Number(item.c_price || 0),
 //           c_mrp: Number(item.c_mrp || item.c_price || 0),
@@ -957,7 +957,7 @@
 //                                   </Link>
 
 //                                   <p className="mt-1 text-sm text-gray-500">
-//                                     {item.c_shop || "Hoop&Heart"}
+//                                     {item.c_shop || "Abhira & Aura"}
 //                                   </p>
 //                                 </div>
 //                               </div>
@@ -1930,7 +1930,7 @@
 
 //           c_name: item.c_name,
 
-//           c_shop: item.c_shop || "Hoop&Heart",
+//           c_shop: item.c_shop || "Abhira & Aura",
 
 //           c_collection: item.c_collection || "",
 
@@ -2011,7 +2011,7 @@
 
 //           c_name: item.c_name,
 
-//           c_shop: item.c_shop || "Hoop&Heart",
+//           c_shop: item.c_shop || "Abhira & Aura",
 
 //           c_collection: item.c_collection || "",
 
@@ -2127,7 +2127,7 @@
 
 //           c_name: item.c_name,
 
-//           c_shop: item.c_shop || "Hoop&Heart",
+//           c_shop: item.c_shop || "Abhira & Aura",
 
 //           c_collection: item.c_collection || "",
 
@@ -2202,7 +2202,7 @@
 //           userId,
 //           productId,
 //           c_name: product.c_name || product.name || "Product",
-//           c_shop: product.c_shop || "Hoop&Heart",
+//           c_shop: product.c_shop || "Abhira & Aura",
 //           c_collection: product.c_collection || "",
 //           c_price: Number(product.c_price || 0),
 //           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -2540,7 +2540,7 @@
 //                                   </Link>
 
 //                                   <p className="mt-1 text-sm text-gray-500">
-//                                     {item.c_shop || "Hoop&Heart"}
+//                                     {item.c_shop || "Abhira & Aura"}
 //                                   </p>
 //                                 </div>
 //                               </div>
@@ -2703,7 +2703,7 @@
 //                     Recently Viewed / Items you may have missed
 //                   </h2>
 //                   <p className="mt-1 text-sm text-gray-500">
-//                     Recently viewed and recommended products from Hoop&Heart.
+//                     Recently viewed and recommended products from Abhira & Aura.
 //                   </p>
 //                 </div>
 //                 <div className="flex gap-4 overflow-x-auto p-4">
@@ -2844,7 +2844,7 @@
 //                               {item.c_name || item.name || "Product"}
 //                             </Link>
 //                             <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
-//                               {item.c_shop || "Hoop&Heart"}
+//                               {item.c_shop || "Abhira & Aura"}
 //                             </p>
 //                             <div className="mt-2 flex items-center gap-2 flex-wrap">
 //                               <strong className="text-base text-gray-900 dark:text-white">
@@ -3674,7 +3674,7 @@ const Cart = () => {
 
           c_name: item.c_name,
 
-          c_shop: item.c_shop || "Hoop&Heart",
+          c_shop: item.c_shop || "Abhira & Aura",
 
           c_collection: item.c_collection || "",
 
@@ -3755,7 +3755,7 @@ const Cart = () => {
 
           c_name: item.c_name,
 
-          c_shop: item.c_shop || "Hoop&Heart",
+          c_shop: item.c_shop || "Abhira & Aura",
 
           c_collection: item.c_collection || "",
 
@@ -3871,7 +3871,7 @@ const Cart = () => {
 
           c_name: item.c_name,
 
-          c_shop: item.c_shop || "Hoop&Heart",
+          c_shop: item.c_shop || "Abhira & Aura",
 
           c_collection: item.c_collection || "",
 
@@ -3946,7 +3946,7 @@ const Cart = () => {
           userId,
           productId,
           c_name: product.c_name || product.name || "Product",
-          c_shop: product.c_shop || "Hoop&Heart",
+          c_shop: product.c_shop || "Abhira & Aura",
           c_collection: product.c_collection || "",
           c_price: Number(product.c_price || 0),
           c_mrp: Number(product.c_mrp || product.c_price || 0),
@@ -4284,7 +4284,7 @@ const Cart = () => {
                                   </Link>
 
                                   <p className="mt-1 text-sm text-gray-500">
-                                    {item.c_shop || "Hoop&Heart"}
+                                    {item.c_shop || "Abhira & Aura"}
                                   </p>
                                 </div>
                               </div>
@@ -4457,7 +4457,7 @@ const Cart = () => {
                     Recently Viewed / Items you may have missed
                   </h2>
                   <p className="mt-1 text-sm text-gray-500">
-                    Recently viewed and recommended products from Hoop&Heart.
+                    Recently viewed and recommended products from Abhira & Aura.
                   </p>
                 </div>
                 <div className="flex gap-4 overflow-x-auto p-4">
@@ -4598,7 +4598,7 @@ const Cart = () => {
                               {item.c_name || item.name || "Product"}
                             </Link>
                             <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
-                              {item.c_shop || "Hoop&Heart"}
+                              {item.c_shop || "Abhira & Aura"}
                             </p>
                             <div className="mt-2 flex items-center gap-2 flex-wrap">
                               <strong className="text-base text-gray-900 dark:text-white">
