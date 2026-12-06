@@ -220,7 +220,7 @@ const NavContainer = () => {
           right: 0 !important;
 
           width: 100% !important;
-          height: 72px;
+          height: 104px;
 
           z-index: 999999 !important;
 
@@ -228,11 +228,11 @@ const NavContainer = () => {
           align-items: center;
 
           gap: 22px;
-          padding: 8px 22px;
+          padding: 0 22px;
 
           box-sizing: border-box;
 
-          background: #111827;
+          background: #100811;
 
           border-bottom: 1px solid #334155;
 
@@ -677,9 +677,9 @@ const NavContainer = () => {
 
         @media (max-width: 768px) {
           .hoop-navbar {
-            height: 64px;
-            min-height: 64px;
-            padding: 8px 12px;
+            height: 72px;
+            min-height: 72px;
+            padding: 3px 12px;
             gap: 8px;
           }
 
@@ -703,7 +703,7 @@ const NavContainer = () => {
 
           .hoop-mobile-menu {
             position: fixed !important;
-            top: 64px !important;
+            top: 72px !important;
             left: 0 !important;
             right: 0 !important;
             display: flex;
@@ -711,7 +711,7 @@ const NavContainer = () => {
             align-items: stretch;
             gap: 6px;
             width: 100%;
-            max-height: calc(100dvh - 64px);
+            max-height: calc(100dvh - 72px);
             overflow-y: auto;
             margin: 0;
             padding: 12px;

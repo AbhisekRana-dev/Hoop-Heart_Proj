@@ -9,7 +9,7 @@ const Layout = () => {
     <div className="min-h-screen flex flex-col bg-gray-50 dark:bg-[#111827] transition-colors duration-300">
       <NavContainer />
 
-      <main className="flex-grow pt-[72px]">
+      <main className="flex-grow pt-[72px] md:pt-[104px]">
         <Outlet />
       </main>
 

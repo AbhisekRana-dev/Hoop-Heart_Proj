@@ -4,7 +4,7 @@ const Logo = () => (
   <>
     <style>{`
       .hoop-navbar {
-        background: #020715 !important;
+        background: #100811 !important;
         padding-top: 0 !important;
         padding-bottom: 0 !important;
         border-bottom-color: rgba(224, 184, 109, 0.34) !important;
@@ -19,25 +19,25 @@ const Logo = () => (
 
       .abhira-aura-navbar-logo {
         display: block;
-        width: 210px;
-        height: 70px;
-        max-width: min(40vw, 210px);
+        width: 312px;
+        height: 104px;
+        max-width: min(42vw, 312px);
         object-fit: contain;
         object-position: left center;
       }
 
       @media (max-width: 768px) {
         .abhira-aura-navbar-logo {
-          width: 174px;
-          height: 58px;
-          max-width: calc(100vw - 145px);
+          width: 198px;
+          height: 66px;
+          max-width: calc(100vw - 136px);
         }
       }
 
       @media (max-width: 380px) {
         .abhira-aura-navbar-logo {
-          width: 150px;
-          height: 50px;
+          width: 165px;
+          height: 55px;
         }
       }
     `}</style>
