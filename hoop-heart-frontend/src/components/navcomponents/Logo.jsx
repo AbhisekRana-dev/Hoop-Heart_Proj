@@ -42,10 +42,10 @@ const Logo = () => (
       }
     `}</style>
     <img
-      src="/abhira-aura-navbar-logo.svg"
+      src="/abhira-aura-logo.svg"
       alt="Abhira&Aura — The Art of Everyday Elegance"
-      width="420"
-      height="140"
+      width="1200"
+      height="330"
       fetchPriority="high"
       draggable={false}
       className="abhira-aura-navbar-logo"
