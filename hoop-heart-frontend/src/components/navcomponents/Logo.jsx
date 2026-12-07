@@ -19,9 +19,9 @@ const Logo = () => (
 
       .abhira-aura-navbar-logo {
         display: block;
-        width: 232px;
-        height: 78px;
-        max-width: min(30vw, 232px);
+        width: 148px;
+        height: 50px;
+        max-width: min(30vw, 148px);
         object-fit: contain;
         object-position: left center;
       }
