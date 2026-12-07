@@ -19,18 +19,18 @@ const Logo = () => (
 
       .abhira-aura-navbar-logo {
         display: block;
-        width: 264px;
-        height: 88px;
-        max-width: min(34vw, 264px);
+        width: 232px;
+        height: 78px;
+        max-width: min(30vw, 232px);
         object-fit: contain;
         object-position: left center;
       }
 
       @media (max-width: 768px) {
         .abhira-aura-navbar-logo {
-          width: 168px;
-          height: 56px;
-          max-width: calc(100vw - 120px);
+          width: 138px;
+          height: 46px;
+          max-width: calc(100vw - 112px);
         }
       }
 
