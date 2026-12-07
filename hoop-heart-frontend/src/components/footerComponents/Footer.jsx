@@ -19,7 +19,7 @@ const Footer = () => {
                 width="1200"
                 height="330"
                 loading="lazy"
-                className="h-auto w-[min(100%,390px)] max-w-full object-contain object-left"
+                className="h-auto w-[min(100%,450px)] max-w-full object-contain object-left"
               />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-6 text-[#d8c6b9]">

@@ -19,25 +19,25 @@ const Logo = () => (
 
       .abhira-aura-navbar-logo {
         display: block;
-        width: 312px;
-        height: 104px;
-        max-width: min(42vw, 312px);
+        width: 440px;
+        height: 120px;
+        max-width: min(46vw, 440px);
         object-fit: contain;
         object-position: left center;
       }
 
       @media (max-width: 768px) {
         .abhira-aura-navbar-logo {
-          width: 198px;
-          height: 66px;
-          max-width: calc(100vw - 136px);
+          width: 220px;
+          height: 61px;
+          max-width: calc(100vw - 140px);
         }
       }
 
       @media (max-width: 380px) {
         .abhira-aura-navbar-logo {
-          width: 165px;
-          height: 55px;
+          width: 178px;
+          height: 49px;
         }
       }
     `}</style>
