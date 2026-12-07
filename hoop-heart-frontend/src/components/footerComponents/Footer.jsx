@@ -9,7 +9,7 @@ const Footer = () => {
   const year = new Date().getFullYear();
   return (
     <footer className="hh-footer w-full border-t border-[#503022] bg-[#100811] text-slate-300">
-      <div className="mx-auto w-full max-w-[1040px] px-4 pb-6 pt-8 sm:px-5 lg:px-6 lg:pt-10">
+      <div className="mx-auto w-full max-w-[1040px] px-4 pb-2 pt-4 sm:px-5 lg:px-6 lg:pt-5">
         <div className="grid grid-cols-2 gap-x-6 gap-y-9 sm:grid-cols-2 sm:gap-10 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
           <section className="col-span-2 lg:col-span-1">
             <Link to="/" className="inline-flex max-w-full items-center" aria-label="Abhira&Aura home">
@@ -71,7 +71,7 @@ const Footer = () => {
       </div>
 
       <div className="border-t border-[#503022] bg-[#0a050b]">
-        <div className="mx-auto flex w-full max-w-[1040px] items-center justify-center px-4 py-4 text-center text-xs text-[#bba99b] sm:px-5 lg:px-6">
+        <div className="mx-auto flex w-full max-w-[1040px] items-center justify-center px-4 py-2.5 text-center text-xs text-[#bba99b] sm:px-5 lg:px-6">
           <p>© {year} Abhira&Aura. All rights reserved.</p>
         </div>
       </div>
