@@ -220,15 +220,15 @@ const NavContainer = () => {
           right: 0 !important;
 
           width: 100% !important;
-          height: 52px;
+          height: 88px;
 
           z-index: 999999 !important;
 
           display: flex;
           align-items: center;
 
-          gap: 12px;
-          padding: 0 12px;
+          gap: 22px;
+          padding: 0 22px;
 
           box-sizing: border-box;
 
@@ -272,8 +272,8 @@ const NavContainer = () => {
         }
 
         .hoop-search {
-          width: min(350px, 100%);
-          height: 32px;
+          width: min(560px, 100%);
+          height: 44px;
 
           display: flex;
           align-items: center;
@@ -290,9 +290,9 @@ const NavContainer = () => {
         }
 
         .hoop-search-icon {
-          margin-left: 10px;
+          margin-left: 14px;
           color: #64748b;
-          font-size: 14px;
+          font-size: 17px;
           flex-shrink: 0;
         }
 
@@ -303,12 +303,12 @@ const NavContainer = () => {
           border: none;
           outline: none;
 
-          padding: 0 9px;
+          padding: 0 12px;
 
           background: transparent;
           color: #1f2937;
 
-          font-size: 13px;
+          font-size: 15px;
         }
 
         .hoop-search-input::placeholder {
@@ -348,13 +348,13 @@ const NavContainer = () => {
         ================================================== */
 
         .hoop-nav-link {
-          height: 32px;
+          height: 42px;
 
           display: flex;
           align-items: center;
 
-          gap: 6px;
-          padding: 0 7px;
+          gap: 7px;
+          padding: 0 11px;
 
           border: none;
           border-radius: 8px;
@@ -364,7 +364,7 @@ const NavContainer = () => {
           color: #f8fafc;
 
           text-decoration: none;
-          font-size: 13px;
+          font-size: 15px;
 
           cursor: pointer;
           white-space: nowrap;
@@ -418,13 +418,13 @@ const NavContainer = () => {
         }
 
         .hoop-account-button {
-          height: 32px;
+          height: 42px;
 
           display: flex;
           align-items: center;
 
-          gap: 6px;
-          padding: 0 7px;
+          gap: 7px;
+          padding: 0 11px;
 
           border: none;
           border-radius: 8px;
@@ -433,7 +433,7 @@ const NavContainer = () => {
 
           color: #f8fafc;
 
-          font-size: 13px;
+          font-size: 15px;
           cursor: pointer;
 
           pointer-events: auto !important;
@@ -546,10 +546,10 @@ const NavContainer = () => {
         ================================================== */
 
         .hoop-theme {
-          width: 50px;
-          height: 26px;
+          width: 58px;
+          height: 30px;
 
-          margin-left: 3px;
+          margin-left: 5px;
 
           border:
             1px solid #3b5b92;
@@ -562,7 +562,7 @@ const NavContainer = () => {
           align-items: center;
           justify-content: space-between;
 
-          padding: 2px 5px;
+          padding: 3px 7px;
 
           position: relative;
 
@@ -574,7 +574,7 @@ const NavContainer = () => {
         }
 
         .hoop-theme svg {
-          font-size: 11px;
+          font-size: 13px;
           z-index: 2;
         }
 
@@ -589,10 +589,10 @@ const NavContainer = () => {
         .hoop-theme-circle {
           position: absolute;
 
-          width: 20px;
-          height: 20px;
+          width: 24px;
+          height: 24px;
 
-          left: 2px;
+          left: 3px;
           top: 2px;
 
           border-radius: 50%;
@@ -604,7 +604,7 @@ const NavContainer = () => {
         }
 
         .hoop-theme-circle.dark {
-          transform: translateX(23px);
+          transform: translateX(27px);
         }
 
         /* ==================================================
@@ -661,7 +661,7 @@ const NavContainer = () => {
           }
 
           .hoop-search {
-            width: min(280px, 100%);
+            width: min(320px, 100%);
           }
         }
 
@@ -741,7 +741,7 @@ const NavContainer = () => {
           }
 
           .hoop-theme-circle.dark {
-            transform: translateX(23px);
+            transform: translateX(19px);
           }
         }
 
