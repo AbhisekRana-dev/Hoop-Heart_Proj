@@ -220,7 +220,7 @@ const NavContainer = () => {
           right: 0 !important;
 
           width: 100% !important;
-          height: 120px;
+          height: 104px;
 
           z-index: 999999 !important;
 

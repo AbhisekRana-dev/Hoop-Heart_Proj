@@ -14,12 +14,12 @@ const Footer = () => {
           <section className="col-span-2 lg:col-span-1">
             <Link to="/" className="inline-flex max-w-full items-center" aria-label="Abhira&Aura home">
               <img
-                src="/abhira-aura-logo.svg"
+                src="/abhira-aura-navbar-logo.svg"
                 alt="Abhira&Aura — The Art of Everyday Elegance"
-                width="1200"
-                height="330"
+                width="420"
+                height="140"
                 loading="lazy"
-                className="h-auto w-[min(100%,450px)] max-w-full object-contain object-left"
+                className="h-auto w-[min(100%,390px)] max-w-full object-contain object-left"
               />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-6 text-[#d8c6b9]">

@@ -19,33 +19,33 @@ const Logo = () => (
 
       .abhira-aura-navbar-logo {
         display: block;
-        width: 440px;
-        height: 120px;
-        max-width: min(46vw, 440px);
+        width: 312px;
+        height: 104px;
+        max-width: min(42vw, 312px);
         object-fit: contain;
         object-position: left center;
       }
 
       @media (max-width: 768px) {
         .abhira-aura-navbar-logo {
-          width: 220px;
-          height: 61px;
-          max-width: calc(100vw - 140px);
+          width: 198px;
+          height: 66px;
+          max-width: calc(100vw - 136px);
         }
       }
 
       @media (max-width: 380px) {
         .abhira-aura-navbar-logo {
-          width: 178px;
-          height: 49px;
+          width: 165px;
+          height: 55px;
         }
       }
     `}</style>
     <img
-      src="/abhira-aura-logo.svg"
+      src="/abhira-aura-navbar-logo.svg"
       alt="Abhira&Aura — The Art of Everyday Elegance"
-      width="1200"
-      height="330"
+      width="420"
+      height="140"
       fetchPriority="high"
       draggable={false}
       className="abhira-aura-navbar-logo"
