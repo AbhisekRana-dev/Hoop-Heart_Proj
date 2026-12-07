@@ -9,8 +9,8 @@ const Footer = () => {
   const year = new Date().getFullYear();
   return (
     <footer className="hh-footer w-full border-t border-[#503022] bg-[#100811] text-slate-300">
-      <div className="mx-auto w-full max-w-[780px] px-3 pb-5 pt-6 sm:px-4 lg:px-5 lg:pt-8">
-        <div className="grid grid-cols-2 gap-x-4 gap-y-5 sm:grid-cols-2 sm:gap-5 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr] lg:gap-x-5">
+      <div className="mx-auto w-full max-w-[1040px] px-4 pb-6 pt-8 sm:px-5 lg:px-6 lg:pt-10">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-9 sm:grid-cols-2 sm:gap-10 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
           <section className="col-span-2 lg:col-span-1">
             <Link to="/" className="inline-flex max-w-full items-center" aria-label="Abhira&Aura home">
               <img
@@ -19,21 +19,21 @@ const Footer = () => {
                 width="420"
                 height="140"
                 loading="lazy"
-                className="h-auto w-[min(100%,168px)] max-w-full object-contain object-left"
+                className="h-[58px] w-[min(100%,180px)] max-w-full object-contain object-left"
               />
             </Link>
-            <p className="mt-2.5 max-w-[230px] text-[11px] leading-4 text-[#d8c6b9] lg:mt-2 lg:text-[9px] lg:leading-[15px]">
+            <p className="mt-4 max-w-sm text-sm leading-6 text-[#d8c6b9]">
               Discover jewellery, thoughtful gifts and everyday finds chosen to make your style feel personal.
             </p>
-            <div className="mt-3 flex flex-wrap items-center gap-1.5 text-[8px] font-semibold text-slate-400 lg:mt-2.5 lg:gap-1 lg:text-[7px]">
-              <span className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-2 py-1 text-emerald-300 lg:px-1.5 lg:py-0.5"><FaShieldAlt className="mr-1 inline" /> Secure shopping</span>
-              <span className="rounded-full border border-blue-500/20 bg-blue-500/10 px-2 py-1 text-blue-300 lg:px-1.5 lg:py-0.5"><FaTruck className="mr-1 inline" /> Tracked orders</span>
+            <div className="mt-5 flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-400">
+              <span className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1.5 text-emerald-300"><FaShieldAlt className="mr-1 inline" /> Secure shopping</span>
+              <span className="rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1.5 text-blue-300"><FaTruck className="mr-1 inline" /> Tracked orders</span>
             </div>
           </section>
 
           <section>
-            <h3 className="mb-2 text-[11px] font-bold uppercase tracking-wide text-white lg:text-[9px]">Explore</h3>
-            <ul className="space-y-2 text-[11px] lg:space-y-1.5 lg:text-[9px]">
+            <h3 className="mb-4 text-sm font-bold uppercase tracking-wider text-white">Explore</h3>
+            <ul className="space-y-3 text-sm">
               <li><Link to="/" className="footer-link">Home</Link></li>
               <li><Link to="/designs" className="footer-link">Shop all designs</Link></li>
               <li><Link to="/cart" className="footer-link">Shopping cart</Link></li>
@@ -54,13 +54,13 @@ const Footer = () => {
           <section className="col-span-2 sm:col-span-1">
             <h3 className="mb-4 text-sm font-bold uppercase tracking-wider text-white">Get in touch</h3>
             <ul className="space-y-3 text-sm">
-              <li className="flex items-start gap-3"><FaMapMarkerAlt className="mt-0.5 shrink-0 text-[#d6a85e]" /><span>Bengaluru, Karnataka</span></li>
+              <li className="flex items-start gap-3"><FaMapMarkerAlt className="mt-1 shrink-0 text-[#d6a85e]" /><span>Bengaluru, Karnataka</span></li>
               <li className="flex items-start gap-3"><FaPhoneAlt className="mt-1 shrink-0 text-[#d6a85e]" /><a href="tel:+918649845920" className="footer-link">8649845920 / 9002811724</a></li>
               <li className="flex items-start gap-3"><FaEnvelope className="mt-1 shrink-0 text-[#d6a85e]" /><a href="mailto:r.abhisek2002@gmail.com" className="footer-link break-all">r.abhisek2002@gmail.com</a></li>
             </ul>
-            <div className="mt-3">
-              <h4 className="mb-2 text-[9px] font-bold uppercase tracking-wide text-slate-500 lg:text-[8px]">Follow Abhira&Aura</h4>
-              <div className="flex gap-1.5">
+            <div className="mt-5">
+              <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">Follow Abhira&Aura</h4>
+              <div className="flex gap-2">
                 <Social href="https://www.instagram.com/abhisekrana_143/" label="Instagram"><FaInstagram /></Social>
                 <Social href="https://www.facebook.com/share/1DdirE6fMs/" label="Facebook"><FaFacebookF /></Social>
                 <Social href="https://www.linkedin.com/in/abhisek-rana-bb1b47263/" label="LinkedIn"><FaLinkedinIn /></Social>
@@ -71,7 +71,7 @@ const Footer = () => {
       </div>
 
       <div className="border-t border-[#503022] bg-[#0a050b]">
-        <div className="mx-auto flex max-w-[780px] items-center justify-center px-3 py-3 text-center text-[9px] text-[#bba99b] sm:px-4 lg:px-5 lg:py-2.5 lg:text-[8px]">
+        <div className="mx-auto flex w-full max-w-[1040px] items-center justify-center px-4 py-4 text-center text-xs text-[#bba99b] sm:px-5 lg:px-6">
           <p>© {year} Abhira&Aura. All rights reserved.</p>
         </div>
       </div>
@@ -82,7 +82,7 @@ const Footer = () => {
 };
 
 function Social({ href, label, children }) {
-  return <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#62432f] bg-[#1b101b] text-[11px] text-[#ead6b6] transition hover:border-[#d6a85e] hover:bg-[#321423] hover:text-white lg:h-6 lg:w-6 lg:text-[9px]">{children}</a>;
+  return <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#62432f] bg-[#1b101b] text-[#ead6b6] transition hover:border-[#d6a85e] hover:bg-[#321423] hover:text-white">{children}</a>;
 }
 
 export default Footer;
